@@ -3,7 +3,7 @@
 ### Instalación y configuración de módulo de KueskiPay
 Los siguientes pasos a seguir son necesarios para instalar el módulo de _KueskiPay_ en tu plataforma de PrestaShop y poder hacer uso del método de pago KueskiPay. 
 
-1. Descarga el módulo de KueskiPay en la [página de PrestaShop](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html). 
+1. Descarga el módulo de KueskiPay en [PrestaShop](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html). 
 
 2. Haz clic en el botón **Descargar**.
 
