@@ -209,3 +209,76 @@ Quedará una línea en blanco.
 12. Haz clic en el botón **Guardar**.
 
 **El widget está instalado y ya es visible en la página de carrito de compras.**
+
+## Instalación de widget en modal de carrito de compras (cart-drawer)
+Para instalar el widget de Kueski Pay y sea visible en el modal de carrito de compras es necesario seguir los siguientes pasos:
+
+1. En la columna de archivos, haz clic en la carpeta de **Snippets**.
+2. Haz clic en **Agregar un nuevo snippet**. <br>
+Se abrirá un modal con el título **Agregar un nuevo fragmento de código**.
+<img width="624" alt="Screen Shot 2022-04-27 at 14 21 33" src="https://user-images.githubusercontent.com/101224062/167201976-a7840e06-9b23-4178-92c5-42aebb29b0eb.png">
+
+> **Imagen 17. Modal para agregar nombre al snippet**
+
+3. En el campo **Crea un nuevo fragmento de código llamado** escribe `kp-cart-drawer-snippet`
+4. Haz clic en el botón **Crear fragmento de código**. <br>
+Se creará un archivo _.liquid_ en blanco.
+5. Pega el siguiente código:
+
+```js
+<!-- Trigger/Open The Modal -->
+<kueskipay-widget
+    data-kpay-widget-type="cart"
+    data-kpay-widget-font-size="12"
+    data-kpay-widget-text-align="left"
+    data-kpay-widget-amount="{{ cart.total_price }}">
+</kueskipay-widget>
+<script
+    id="kpay-advertising-script"
+    defer
+    src="https://cdn.kueskipay.com/widgets.js?authorization={{APIKEY}}&sandbox=false&integration=shopify&version=v1.0"
+    onload="new KueskipayAdvertising().init()"
+></script>
+```
+
+> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
+> Reemplaza el texto **API-KEY** por la llave _Public API Key_ proporcionada por el equipo de Kueski.
+
+![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/ac4b5c8d-620d-4efc-871d-e6c4969d93bb)
+
+> **Imagen 18. Ejemplo de snippet con API-KEY en archivo kp-cart-drawer-snippet.liquid**
+
+6. Haz clic en el botón **Guardar**. <br>
+Saldrá un mensaje de texto diciendo _Asset saved_.
+7. En la carpeta **Snippets** busca el archivo **cart-drawer.liquid**
+8. Identifica en el código el siguiente fragmento: `cart__ctas`
+
+![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4742a3eb-5e11-421e-a134-57408ec247c9)
+
+> **Imagen 19. Herramienta para identificar fragmento de código**
+
+> :bulb: **TIP:**  
+> Usa el buscador para localizar el fragmento de código:<br>
+Mac: **cmd** + **f**
+Windows: **ctrl** + **f**
+
+9. Posiciona el cursor al inicio del código del paso anterior.
+![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/c76f8de4-f1b6-42dc-9dc9-73894b51ad16)
+
+> **Imagen 20. Cursor al inicio de la línea de código**
+
+10. Da enter. <br>
+Quedará una línea en blanco.
+
+11. En la línea en blanco, copia el siguiente fragmento de código:
+```js
+<div>{% render 'kp-cart-drawer-snippet' %}</div>
+```
+
+![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4a7fb8fa-df58-4648-8da3-a494012cc35e)
+
+> **Imagen 21. Fragmento de código posicionado**
+
+12. Haz clic en el botón **Guardar**.
+
+**El widget está instalado y ya es visible en el modal de carrito de compras.**
