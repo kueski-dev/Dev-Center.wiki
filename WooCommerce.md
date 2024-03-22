@@ -1,99 +1,95 @@
 # Antes de iniciar
-Los requisitos para instalar el método de pago KueskiPay son los siguientes:
+Los requisitos para instalar el método de pago Kueski Pay en WooCommerce son los siguientes:
 
-* Versión de _WooCommerce_ 1.0.6.
-* La llave **API KEY** y el **API SECRET** provista por el equipo de Kueski antes de la integración.
-
-> :bulb: **TIP:**  
-> Tener a la mano la llave **API KEY** y **API SECRET** proporcionada por el equipo de Kueski, ya que serán solicitadas durante la integración.
+* Descargar el plugin de Kueski Pay dando click en [este enlace](https://github.com/kueski-dev/Dev-Center/files/14716101/kueski-WC8_v1.2.7.zip)
 
 
-# Instalar plugin de KueskiPay
-Los siguientes pasos a seguir son necesarios para instalar el plugin de _KueskiPay_ en tu plataforma de WooCommerce y poder hacer uso de su método de pago. 
+> [!TIP]
+> Tener a la mano la llave API KEY y API SECRET proporcionada por el equipo de Kueski, ya que serán solicitadas durante la sección [Configurar plugin de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce#configurar-plugin-kueskipay).
 
-1. Ingresar a su cuenta de WooCommerce.
+# Instalar plugin de Kueski Pay
+Los siguientes pasos a seguir son necesarios para instalar el plugin de _Kueski Pay_ en tu plataforma de WooCommerce y poder hacer uso de su método de pago. 
+
+1. Ingresar a tu panel de WordPress.
 2. En el menú del lado izquierdo, seguir el siguiente flujo **Plugins** -> **Añadir nuevo**. <br>
 3. Dar click al botón **Subir plugin**.
 
-<img width="1791" alt="Screen Shot 2022-04-19 at 14 18 27" src="https://user-images.githubusercontent.com/101224062/164089427-f744c2fe-39f5-4bcf-8176-b0b5cc42a257.png">
+   <img width="1791" alt="Imagen 1. Ejemplo paso 3" src="https://user-images.githubusercontent.com/101224062/164089427-f744c2fe-39f5-4bcf-8176-b0b5cc42a257.png">
 
-> **Imagen 1. Botón para subir plugin**
+   > _Imagen 1. Ejemplo paso 3_
 
+4. Dar click al botón **Seleccionar archivo.** <br>
+_Se abrirá un modal para seleccionar el archivo._
 
-4. Dar click al botón **Seleccionar archivo**. <br>
-Se abrirá un modal para seleccionar el archivo.
-<img width="1786" alt="Screen Shot 2022-04-19 at 14 27 20" src="https://user-images.githubusercontent.com/101224062/164090222-a4848a95-aca6-4372-8e47-13e48dd700aa.png">
+   <img width="1786" alt="Imagen 2. Ejemplo paso 4" src="https://user-images.githubusercontent.com/101224062/164090222-a4848a95-aca6-4372-8e47-13e48dd700aa.png">
 
-> **Imagen 2. Botón para seleccionar el archivo** 
+   > _Imagen 2. Ejemplo paso 4_
 
-5. Seleccionar el archivo WooCommerce 1.0.6.zip
+5. Seleccionar el archivo **kueski-WC8_v1.2.7.zip**
 
-![Screen Shot 2022-04-19 at 14 30 06](https://user-images.githubusercontent.com/101224062/164090393-4f4d060c-6e8c-4b8a-88a9-d1868d369945.png)
+> [!IMPORTANT]
+> El archivo que sube tiene que ser en formato **.zip** <br>
+> Si el archivo se descomprimió al descargarse, es necesario comprimirlo de nuevo antes de subirlo a WordPress.
 
 6. Dar click al botón **Instalar ahora**.
-<img width="1785" alt="Screen Shot 2022-04-19 at 14 30 52" src="https://user-images.githubusercontent.com/101224062/164090627-7a051c5c-ca43-4906-b8fe-590803a7b3a9.png">
 
-> **Imagen 3. Botón para instalar el plugin**
+   <img width="1785" alt="Imagen 3. Ejemplo paso 6" src="https://user-images.githubusercontent.com/101224062/164090627-7a051c5c-ca43-4906-b8fe-590803a7b3a9.png">
 
-7. Dar click al botón **Activar plugin**
+   > _Imagen 3. Ejemplo paso 6_
 
-<img width="1790" alt="Screen Shot 2022-04-19 at 14 37 09" src="https://user-images.githubusercontent.com/101224062/164091608-ff5db9d4-55fb-42c5-a17c-58cdc3b56cdf.png">
+7. Dar click al botón **Activar plugin**.
 
-> **Imagen 4. Botón para activar el plugin de KueskiPay**
+   <img width="1790" alt="Imagen 4. Ejemplo paso 7" src="https://user-images.githubusercontent.com/101224062/164091608-ff5db9d4-55fb-42c5-a17c-58cdc3b56cdf.png">
 
-![Screen Shot 2022-04-19 at 14 35 07](https://user-images.githubusercontent.com/101224062/164091117-ebe60a8e-c0d1-4bcd-ab36-7d17e484a13e.png)
+   > _Imagen 4. Ejemplo paso 7_
 
-**✔️ El plugin de KueskiPay está instalado.**
+> [!IMPORTANT]
+> En caso de tener instalado otra versión del plugin de Kueski Pay, es importante reemplazar el anterior con el que se caba de subir. Dar click al botón **REEMPLAZAR EL ACTUAL CON EL SUBIDO**. Procedemos a seguir con los siguientes pasos de la guía. 
 
-# Configurar plugin KueskiPay
+**✔️ El plugin de _Kueski Pay_ está instalado.**
 
-1. Dar click al botón **Configuración** de la casilla **Kueski WooCommerce Plugin**.
+# Configurar plugin de Kueski Pay
 
-<img width="1789" alt="Screen Shot 2022-04-19 at 14 40 40" src="https://user-images.githubusercontent.com/101224062/164091988-601a10b7-330b-426a-899d-3f0de3fb4d87.png">
+1. Dar click al botón **Configuración** de la casilla **Kueski WooCommerce Plugin.**
 
-> **Imagen 5. Botón para configurar el plugin de KueskiPay**
+   <img width="1789" alt="Imagen 5. Ejemplo paso 1" src="https://user-images.githubusercontent.com/101224062/164091988-601a10b7-330b-426a-899d-3f0de3fb4d87.png">
 
-2. Mandar el _URL_ del campo **Manual de Configuración** al personal de Kueski que proporcionó la guía de instalación.
+   > _Imagen 5. Ejemplo paso 1_
 
-<img width="1788" alt="Screen Shot 2022-04-19 at 14 43 47" src="https://user-images.githubusercontent.com/101224062/164092487-b021511d-2050-4960-96a9-5d644651c6db.png">
+2. Mandar el _URL de conciliación_ del campo **Manual de Configuración** al personal de Kueski que proporcionó esta guía de instalación.
 
-> Imagen 6. URL único
+   <img width="1789" alt="Imagen 6. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/8810f641-1cd4-41a7-bf8b-f381dddfff3d">
 
-![Screen Shot 2022-04-19 at 14 46 43](https://user-images.githubusercontent.com/101224062/164092802-8d5bb057-464e-4c27-941c-e3ba1972e22e.png)
+   > _Imagen 6. Ejemplo paso 2_
+
+> [!CAUTION]
+> Es necesario que Kueski tenga tu _URL de conciliación_, ya que es necesario para el correcto funcionamiento del plugin.
 
 3. Llenar los campos con la siguiente información:
-    * **Activate:** `Active` <br> 
-        * Esta casilla es necesario que este seleccionada. Activa el widget de KueskiPay.
-        ![Screen Shot 2022-04-19 at 14 44 49](https://user-images.githubusercontent.com/101224062/164104360-bd3b950e-450d-463e-ae73-bb92388b0f3b.png)
+   * **Activate**: :white_check_mark:
+   * **Kueski API Key:** `{{API KEY}}`
+   * **Kueski Secret Key:** `{{API SECRET}}`
+   * **Leave orders with payment Accepted in Completed:** :black_square_button:
+      > Esta casilla se recomienda dejarla vacía, ya que cambiará el estatus de la orden a _Completado_ en cuanto se procese el pago, aun si el envío no se ha hecho. 
+   * **Debug Mode:** :white_check_mark:
+      > Esta casilla es necesario que este seleccionada. Permite ver los logs en caso de haber un error.
 
-    * **Kueski API Key:** `{{API KEY}}` <br> 
-        * **Ejemplo:** `8a8b4ce1-a4d0-4205-912c-56b03afbb34f` <br> 
-        ![Screen Shot 2022-04-19 at 14 44 53](https://user-images.githubusercontent.com/101224062/164103927-8da93f00-561e-4902-9047-c862250baa74.png)
+   <img width="1789" alt="Imagen 7. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/daa75109-0eb0-42b7-a55d-6e949eddaaac">
 
-    * **Kueski Secret Key:** `{{API SECRET}}` <br> 
-        * **Ejemplo:** `01409e49-bbe1-4574-be6d-995112990959` <br> 
-        ![Screen Shot 2022-04-19 at 14 45 08](https://user-images.githubusercontent.com/101224062/164094754-01d53d8c-c877-4ba5-a27f-3706f3de040c.png)
+   > _Imagen 7. Ejemplo paso 3_
 
-    * **Leave orders with payment Accepted in Completed:** <br> 
-        * Esta casilla se recomienda dejarla vacía, ya que cambiará el estatus de la orden a **Completada** en cuanto se procese el pago, aun si el envío no se ha hecho. <br> ![Screen Shot 2022-04-19 at 14 45 15](https://user-images.githubusercontent.com/101224062/164104769-859c8070-06a6-4aeb-8001-358cc4448ede.png)
+4. Llenar los campos con la siguiente información:
+   * **Color del widget producto** `Negro`
+   * **Color del widget carrito** `Negro`
+   * **Color del widget checkout** `Negro`
+     > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Blanco` en los tres campos anteriores.
+   * **Tamaño de la fuente** `12`
+   * **Tamaño de la fuente** `Izquierda`
 
-    * **Modal:** 
-        * Esta casilla se recomienda dejarla vacía, ya que abre un modal al procesar el pago y en caso de tener bloqueadas las ventanas emergentes, causará un error.  <br> ![Screen Shot 2022-04-19 at 14 45 19](https://user-images.githubusercontent.com/101224062/164104865-92e83d58-4164-43da-baca-0af2dbb0a8f9.png)
+   <img width="1789" alt="Imagen 8. Ejemplo paso 4" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/42ab58c0-cd79-49b3-bfc6-bc2592671159">
 
-    * **Show widget on product sheet:** `Active` <br> 
-        * Esta casilla es necesario que este seleccionada. Muestra el widget de KueskiPay en la página del producto.
-        ![Screen Shot 2022-04-19 at 14 45 23](https://user-images.githubusercontent.com/101224062/164104937-643fa0d8-cd47-4dc4-8dcc-18f919542d24.png)
+   > _Imagen 8. Ejemplo paso 4_
 
-    * **Show widget on cart summary:** `Active` <br> 
-        * Esta casilla es necesario que este seleccionada. Muestra el widget de KueskiPay en el carrito de compras. 
-        ![Screen Shot 2022-04-19 at 14 45 26](https://user-images.githubusercontent.com/101224062/164104989-a8f52915-fb9b-4225-930c-99e685cd4c11.png)
+5. Dar click al botón **Guardar los cambios.**
 
-    * **Sandbox Mode:** 
-        * Esta casilla es para activar el modo de prueba. Si se activa, los pagos no se verán procesados. <br> ![Screen Shot 2022-04-19 at 15 32 32](https://user-images.githubusercontent.com/101224062/164105428-b90291cd-699b-4327-a44f-f28a32bd9719.png)
-
-    * **Debug Mode:** `Active` <br> 
-        * Esta casilla es necesario que este seleccionada. Permite ver los logs en caso de haber un error.
-        ![Screen Shot 2022-04-19 at 14 45 33](https://user-images.githubusercontent.com/101224062/164105111-df5c5b23-d663-4e81-903a-c6d138436a30.png)
-
-4. Dar click al botón **Guardar los cambios**. <br>
-El plugin de _KueskiPay_ ya está configurado y listo para usar en el comercio. 
+**✔️El plugin de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
