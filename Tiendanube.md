@@ -1,75 +1,70 @@
-# Instalar Kueski Pay en Tiendanube
-Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta.
+Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito.
 
-Para ofrecer Kueski Pay en nuestro comercio primero debemos instalar su aplicación, en esta guía te diremos como.
+Para ofrecer Kueski Pay en tu comercio debes instalar su aplicación, en esta guía te diremos como.
 
-## Antes de iniciar
-Los requisitos para iniciar la instalación de Kueski Pay son los siguientes:
+> [!IMPORTANT]
+> Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
 
-* Tener una cuenta en Tiendanube
-* La llave **API pública** 
-* La llave **API secreta**
+# Antes de iniciar
+Los requisitos para instalar el método de pago _Kueski Pay_ en Tiendanube son los siguientes:
 
-> :warning: **IMPORTANTE:** 
-> Tener a la mano las llaves **API pública** y **API secreta** proporcionadas por el equipo de Kueski, ya que serán solicitadas durante la integración. <br>
-En caso de no tenerlas, contactar al equipo de Kueski Pay.
+* Tener un plan Tiendanube `Básico` o superior, consulta planes y precios dando click en [este enlace](https://www.tiendanube.com/mx/planes-y-precios).
+* `Pedir teléfono de contacto` en las Opciones del checkout:
+  * Ingresa al administrador de tu Tiendanube. 
+  * En el menú del lado izquierdo, seguir el siguiente flujo **Configuración** -> **Opciones del checkout**.
+  * Seleccionar la casilla **Pedir teléfono de contacto**. 
 
-Una vez contemos con las llaves, debemos de seguir los siguientes pasos para instalar la aplicación de Kueski Pay en Tiendanube:
+       <img width="600" alt="Imagen 1. Casilla para pedir teléfono de contacto" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/69261820-282a-4891-ac32-6834df6cda55">
 
-## Configura Tiendanube
-Es indispensable configurar las opciones del checkout de tu Tiendanube para que la aplicación de Kueski Pay se muestre correctamente.
+       > _Imagen 1. Casilla para pedir teléfono de contacto_
 
-1. Ingresa al **Administrador de Tiendanube**. 
-2. En el menú del lado izquierdo ir a la sección **Configuración** > **Opciones de checkout**.
-3. Selecciona la casilla **Pedir teléfono de contacto**. 
+  * Dar click al botón **Guardar** ubicado en la parte superior o inferior. 
 
-<img width="400" alt="Screen Shot 2023-03-09 at 11 59 59" src="https://user-images.githubusercontent.com/126621078/224128024-0c4c66ae-7284-469c-a0a4-9152b8993788.png">
+> [!CAUTION]
+> Es indispensable configurar las _Opciones del checkout_ de tu Tiendanube para que el método de pago _Kueski Pay_ se muestre en el checkout.
 
-> **Imagen 1. Casilla para pedir teléfono de contacto.**
+> [!TIP]
+> Tener a la mano la llave **API KEY** y **API SECRET** proporcionada por el equipo de Kueski, ya que serán solicitadas durante la sección [Configurar aplicación de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#configurar-aplicación-de-kueski-pay).
 
-4. Haz clic al botón **Guardar cambios** ubicado en la parte inferior. 
+# Instalar aplicación de Kueski Pay
 
-## Instala aplicación de Kueski Pay
-Podemos empezar con la instalación de la aplicación de Kueski Pay una vez terminemos con la configuración de Tiendanube.
+Los siguientes pasos a seguir son necesarios para instalar la aplicación de _Kueski Pay_ en tu plataforma de Tiendanube y poder hacer uso de su método de pago.
 
-1. Ingresa a la [tienda de aplicaciones de Tiendanube](https://www.tiendanube.com.mx/tienda-aplicaciones-nube/kueski-pay).  
-2. Haz clic en el botón **Instalar aplicación** que se encuentra del lado izquierdo.
-<img width="800" alt="Screen Shot 2023-03-08 at 11 24 13" src="https://user-images.githubusercontent.com/126621078/223802636-52d9340b-2f57-4fb1-9c82-8624ba8888a7.png">
+1. Buscar la aplicación _Kueski Pay_ en la tienda de aplicaciones de Tiendanube, puedes hacerlo directamente dando click a [este enlace](https://www.tiendanube.com.mx/tienda-aplicaciones-nube/kueski-pay).  
+2. Dar click al botón **Instalar aplicación**.
 
-> **Imagen 2. Botón para descargar aplicación de Kueski Pay.**
+   <img width="600" alt="Imagen 2. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/8f88693b-1da9-46e0-a053-6d2ae5567cda">
 
-3. Haz clic en el botón **Aceptar y empezar a usar**, para aceptar los permisos solicitados por la aplicación. <br>
+   > _Imagen 2. Ejemplo paso 2_
 
-<img width="800" alt="Screen Shot 2022-08-08 at 16 44 20" src="https://user-images.githubusercontent.com/101224062/183527154-2486aaf2-77b4-43c9-a5d9-26c922066a90.png">
+3. Dar click al botón **Aceptar y empezar a usar**. <br>
 
-> **Imagen 3. Botón para aceptar permisos de uso.**
+   <img width="300" alt="Imagen 3. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/8260bf70-f0cb-4d39-9ef5-e588105f7f59">
 
-Una vez aceptados los permisos se abrirá la pantalla de configuración de Kueski Pay. 
+   > _Imagen 3. Ejemplo paso 3_
 
-## Configuración de Kueski Pay
-Cuando tengamos la aplicación instalada el siguiente paso es configurar Kueski Pay para que sepa que comercio somos.
+Una vez aceptados los permisos se abrirá la pantalla de configuración de _Kueski Pay_. 
 
-1. Llena los siguientes campos con sus respectivas llaves:
-   * **API pública**
-   * **API secreta** 
+# Configurar aplicación de Kueski Pay
+Cuando tengamos la aplicación instalada el siguiente paso es configurar _Kueski Pay_.
 
-<img width="800" alt="Screen Shot 2022-08-08 at 16 47 55" src="https://user-images.githubusercontent.com/101224062/183528003-8ed54642-f097-4971-88cf-5bf57179aca6.png">
+1. Llena los campos con la siguiente información:
+   * **API pública:** `{{API KEY}}`
+   * **API secreta:** `{{API SECRET}}`
 
-> **Imagen 4. Pantalla de configuración de Kueski Pay.**
+      <img width="800" alt="Imagen 4. Ejemplo paso 1" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/9cb520f7-1ced-469c-8683-3c4ed2007363">
 
-2. Haz clic en el botón **Ingresar**. <br>
-Se mostrará un mensaje de éxito si la instalación fue realizada correctamente. 
+      > _Imagen 4. Ejemplo paso 1_
 
-<img width="800" alt="Screen Shot 2022-08-08 at 16 56 48" src="https://user-images.githubusercontent.com/101224062/183528342-83bae883-fb72-4fb1-a62e-677948473b50.png">
+2. Dar click al botón **Ingresar**.
 
-> **Imagen 5. Mensaje de éxito.**
+   <img width="800" alt="Imagen 5. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/f9cc5020-455a-4f2f-83b6-7064537eb567">
 
-KueskiPay ha sido instalado en tu plataforma de **Tiendanube**. 
+   > _Imagen 5. Ejemplo paso 2._
 
-# Configura el widget de Kueski Pay
-El widget de Kueski Pay que se muestra en tu comercio puede tener diferentes estilos para adecuarse al diseño de tu comercio. Sigue los siguientes pasos para configurar el widget:
+> [!IMPORTANT]
+> Se mostrará el mensaje de éxito **Pudimos crear el proveedor de pagos de manera satisfactoria** si la instalación fue realizada correctamente.
 
-1. Ingresa al [Configurador de widgets promocionales](https://kueski-tiendanube.comercio.ai/web-component?locale=es&store=1161492).
-2. Copia el URL de algún producto de tu comercio. 
-3. Pega el URL del paso anterior en el campo **Url de producto**.
+🎉 **La aplicación de _Kueski Pay_ ya está configurada y lista para usar en el comercio.**
+
 
