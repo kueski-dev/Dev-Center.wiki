@@ -1,41 +1,87 @@
-## Antes de iniciar
+Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito.
 
-### Instalación y configuración de módulo de KueskiPay
-Los siguientes pasos a seguir son necesarios para instalar el módulo de _KueskiPay_ en tu plataforma de PrestaShop y poder hacer uso del método de pago KueskiPay. 
+Para ofrecer Kueski Pay en tu comercio debes instalar su módulo, en esta guía te diremos como.
 
-1. Descarga el módulo de KueskiPay en [PrestaShop](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html). 
+> [!IMPORTANT]
+> Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
 
-2. Haz clic en el botón **Descargar**.
+# Antes de iniciar
+Los requisitos para instalar el método de pago _Kueski Pay_ en PrestaShop son los siguientes:
 
-3. Inicia sesión en PrestaShop Marketplace. 
+* Descargar el módulo de _Kueski Pay_ en el Marketplace de PrestaShop, puedes hacerlo directamente dando click a [este enlace](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html)
 
-4. En el menú del lado izquierdo, sigue el siguiente flujo: **MEJORAS** -> **Módulos** -> **Módulos y Servicios**. 
+> [!TIP]
+> Tener a la mano la llave **API KEY** y **API SECRET** proporcionada por el equipo de Kueski, ya que serán solicitadas durante la sección [Configurar plugin de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/PrestaShop#configurar-módulo-de-kueski-pay).
 
-5. Haz clic en el botón **Subir un módulo**. <br>
-Se abrirá un modal para subir el módulo. 
+# Instalar módulo de Kueski Pay
+Los siguientes pasos a seguir son necesarios para instalar el módulo de _Kueski Pay_ en tu plataforma de PrestaShop y poder hacer uso de su método de pago.
 
-6. Selecciona el archivo **v1.0.7-kueski.zip** <br>
-La instalación iniciará automáticamente. 
+1. Ingresar a tu panel de PrestaShop.
 
-7. Haz clic en el botón **Configurar**.
+2. En el menú del lado izquierdo, seguir el siguiente flujo **Módulos** -> **Administrador de módulos**. 
 
-8. Llena los campos con la siguiente información:
-   * **API KEY:** {{API KEY}} <br>
-   * **API SECRET:** {{API SECRET}} <br>
-   * **Mostrar widget en la ficha del producto:** Sí <br>
-   * **Mostrar widget en resumen de compra:** Sí <br>
-   * **Activar Sandbox:** No <br>
-   * **Estado de una Orden Aceptada:** Pago aceptado <br>
-   * **Estado de una Orden con Error o Pago Inválido:** Error en pago <br>
-   * **Ventana Modal (El cliente no saldrá de tu página):** No <br>
+3. Dar click al botón **Subir un módulo**. <br>
+_Se abrirá un modal para seleccionar el archivo._
 
-> :page_facing_up: **NOTA:**  
-> Esta configuración te abre otra ventana en forma de modal, por lo tanto, si tu navegador está configurado para no permitirlos, no se verá el método de pago de KueskiPay.
+   <img width="800" alt="Imagen 1. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6a093638-a5c1-47eb-8969-0f3621457d0c">
 
-   * **Activar Log:** Sí
+   > _Imagen 1. Ejemplo paso 3_
 
-9. Haz clic en el botón **Guardar cambios**.
+4. Seleccionar el archivo del módulo de _Kueski Pay_<br>
+_La instalación iniciará automáticamente._
 
-10. Manda el URL del campo **Notificaciones** al personal de Kueski que proporcionó la guía de instalación. 
+> [!IMPORTANT]
+> El archivo que se sube tiene que ser en formato **.zip** <br>
+> Si el archivo se descomprimió al descargarse, es necesario comprimirlo de nuevo antes de subirlo a PrestaShop.
 
-**El método de pago y widget de KueskiPay se encuentran instalados.**
+:white_check_mark: **El módulo de _Kueski Pay_ está instalado.**
+
+# Configurar plugin de Kueski Pay
+
+Cuando tengamos el módulo instalado el siguiente paso es configurar _Kueski Pay_.
+
+1. Dar click al botón **Configurar**.
+
+   <img width="400" alt="Imagen 2. Ejemplo paso 1" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/890ad5dd-0aee-47f7-ae15-c181a5f14256">
+
+   > _Imagen 2. Ejemplo paso 1_
+
+2. Mandar el URL de conciliación del campo **Notificaciones** al personal de Kueski que proporcionó esta guía de instalación.
+
+     <img width="400" alt="Imagen 3. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6522d306-aaf0-46c7-ba8b-e4da09603d43">
+
+     > _Imagen 3. Ejemplo paso 2_
+
+> [!CAUTION]
+> Es necesario que Kueski tenga tu URL de conciliación, ya que es necesario para el correcto funcionamiento del método de pago.
+
+
+3. Llenar los campos con la siguiente información:
+   * **API KEY**: `{{API KEY}}`
+   * **API SECRET**: `{{API SECRET}}`
+   * **Activar Sandbox**: `No`
+   * **Estado de una Orden Aceptada**: `Pago aceptado`
+   * **Estado de una Orden con Error o Pago Inválido**: `Error en pago`
+   * **Activar Log**: `Sí`
+     > Este toggle es necesario que este activo. Permite ver los logs en caso de haber un error.
+
+     <img width="800" alt="Imagen 4. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/50baac2f-ba6a-421b-a031-a74f0a590b63">
+
+     > _Imagen 4. Ejemplo paso 3_
+
+4. Llenar los campos con la siguiente información:
+   * **Color del widget**: `Negro`
+   * **Color del widget en el carrito**: `Negro`
+   * **Color del widget en el checkout**: `Negro`
+     > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Blanco` en los tres campos anteriores.
+   * **Tamaño de fuente del widget**: `12px`
+   * **Alineación del texto**: `Izquierda`
+
+     <img width="800" alt="Imagen 5. Ejemplo paso 4" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/27a9765d-846b-426a-a2c3-bfe3e24fc966">
+
+     > _Imagen 5. Ejemplo paso 4_
+
+5. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
+
+:tada: **El módulo de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
+
