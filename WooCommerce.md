@@ -31,7 +31,7 @@ _Se abrirá un modal para seleccionar el archivo._
 
    > _Imagen 2. Ejemplo paso 4_
 
-5. Seleccionar el archivo **kueski-WC8_v1.2.7.zip**
+5. Seleccionar el archivo **kueski-WC8_v1.3.1.zip**
 
 > [!IMPORTANT]
 > El archivo que se sube tiene que ser en formato **.zip** <br>
