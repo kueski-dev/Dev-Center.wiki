@@ -293,8 +293,7 @@ Esto será necesario para los enlaces de instalación en los siguientes pasos.
 ## Habilitar la extensión para instalar el widget de Kueski Pay
 Para mostrar el widget en el editor de tema, es necesario activar la extensión desde la configuración del editor siguiendo estos pasos:
 
-1. a) Acceder al siguiente enlace (sustituyendo el valor de `<dominio-myshopify>`):<br>`https://<dominio-myshopify>/admin/themes/current/editor?context=apps&activateAppId=7d6d94e0-6ce7-439c-b75d-704e092d3cb9/widget-embed`
-   b) Ingresar a la personalización del Tema Actual e ingresar a las Aplicaciones Integradas.
+1. Ingresar a la personalización del Tema Actual e ingresar a las Aplicaciones Integradas en la primera barra vertical de la izquierda, o bien, acceder al siguiente enlace (sustituyendo el valor de `<dominio-myshopify>`):<br>`https://<dominio-myshopify>/admin/themes/current/editor?context=apps&activateAppId=7d6d94e0-6ce7-439c-b75d-704e092d3cb9/widget-embed`
 2. Haz clic en el switch de la extensión de "Kueski Pay Widget" para habilitarlo.
 3. Haz clic en el botón de **Guardar**.
 
