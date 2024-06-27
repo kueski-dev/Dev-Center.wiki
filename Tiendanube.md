@@ -10,7 +10,7 @@ Los requisitos para instalar el método de pago _Kueski Pay_ en Tiendanube son l
 
 * Tener un plan Tiendanube `Básico` o superior, consulta planes y precios dando click en [este enlace](https://www.tiendanube.com/mx/planes-y-precios).
 * `Pedir teléfono de contacto` en las Opciones del checkout:
-  * Ingresa al administrador de tu Tiendanube. 
+  * Ingresar al administrador de tu Tiendanube. 
   * En el menú del lado izquierdo, seguir el siguiente flujo **Configuración** -> **Opciones del checkout**.
   * Seleccionar la casilla **Pedir teléfono de contacto**. 
 
@@ -69,9 +69,12 @@ Cuando tengamos la aplicación instalada el siguiente paso es configurar _Kueski
 
 # Configurar widget de Kueski Pay
 
-Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la plataforma de Tienda Nube. El widget _Kueski Pay_ será visible en automático al completar los pasos de la sección [Instalar aplicación de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#instalar-aplicaci%C3%B3n-de-kueski-pay) en la página de producto y carrito de compras.
+Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la plataforma de Tiendanube. 
 
-1. Ingresa al administrador de tu Tiendanube. 
+> [!NOTE]
+> El widget _Kueski Pay_ será visible en automático al completar los pasos de la sección [Instalar aplicación de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#instalar-aplicaci%C3%B3n-de-kueski-pay) en la página de producto y carrito de compras.
+
+1. Ingresar al administrador de tu Tiendanube. 
 2. En el menú del lado izquierdo, seguir el siguiente flujo **Ventas** -> **Lista de ventas**.
 3. Dar click al botón **Aplicaciones**.
 4. Dar click a la opción **Kueski Pay - Configura tu Widget**.
@@ -84,9 +87,9 @@ Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la p
    * **Modo oscuro**: `No`
      > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Si`.
    * **Tamaño de fuente**: `12` `14` `16`
-     > Esta opción es para definir el tamaño del texto del widget. El valor por default es `12`
+     > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_. El valor por default es `12`
    * **Alineacion de texto**: `Izquierda` `Centro` `Derecha`
-     > Esta opción es para definir la orientación del texto del widget. El valor por default es `Izquierda`
+     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_. El valor por default es `Izquierda`
 
       <img width="300" alt="Imagen 2. Ejemplo paso 5" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/b52b7105-5da3-477e-8c3f-c0bb7a69e30f">
 
@@ -94,4 +97,4 @@ Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la p
 
 6. Dar click al botón **Guardar**.
 
-🎉 El widget ya es visible con la configuración escogida en la página de producto y carrito de compras.
+✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
