@@ -69,19 +69,38 @@ Cuando tengamos el módulo instalado el siguiente paso es configurar _Kueski Pay
 
      > _Imagen 4. Ejemplo paso 3_
 
-4. Llenar los campos con la siguiente información:
+4. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
+
+:tada: **El módulo de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
+
+# Configurar widget de Kueski Pay
+
+Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la plataforma de PrestaShop. 
+
+> [!NOTE]
+> El widget _Kueski Pay_ será visible en automático al completar los pasos de la sección [Instalar módulo de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/PrestaShop#instalar-módulo-de-kueski-pay) en la página de producto, carrito de compras y checkout.
+
+1. Ingresar a la configuración del módulo de _Kueski Pay_ en PrestaShop:
+   * _Ingresar a tu panel de PrestaShop._
+   * _En el menú del lado izquierdo, seguir el siguiente flujo **Módulos** -> **Administrador de módulos** -> **Payment**._ 
+   * _Dar click al botón **Configurar** en la sección **Kueski Pay**._
+
+2. Llenar los campos con la siguiente información:
    * **Color del widget**: `Negro`
    * **Color del widget en el carrito**: `Negro`
    * **Color del widget en el checkout**: `Negro`
      > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Blanco` en los tres campos anteriores.
    * **Tamaño de fuente del widget**: `12px`
+     > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_, puedes elegir entre `12px`, `14px` y `16px`. El valor por default es `12px`
    * **Alineación del texto**: `Izquierda`
+     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `Izquierda` y `Derecha`. El valor por default es `Izquierda`
 
-     <img width="800" alt="Imagen 5. Ejemplo paso 4" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/27a9765d-846b-426a-a2c3-bfe3e24fc966">
+     <img width="1000" alt="Imagen 1. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/27a9765d-846b-426a-a2c3-bfe3e24fc966">
 
-     > _Imagen 5. Ejemplo paso 4_
+     > _Imagen 1. Ejemplo paso 2_
 
-5. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
+3. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
 
-:tada: **El módulo de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
+✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
+
 
