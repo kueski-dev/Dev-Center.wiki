@@ -86,10 +86,10 @@ Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la p
 5. Llenar los campos con la siguiente información:
    * **Modo oscuro**: `No`
      > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Si`.
-   * **Tamaño de fuente**: `12` `14` `16`
-     > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_. El valor por default es `12`
-   * **Alineacion de texto**: `Izquierda` `Centro` `Derecha`
-     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_. El valor por default es `Izquierda`
+   * **Tamaño de fuente**: `12`
+     > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_, puedes elegir entre `12`, `14` y `16`. El valor por default es `12`
+   * **Alineacion de texto**: `Izquierda`
+     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `Izquierda`, `Centro` y `Derecha`. El valor por default es `Izquierda`
 
       <img width="300" alt="Imagen 2. Ejemplo paso 5" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/b52b7105-5da3-477e-8c3f-c0bb7a69e30f">
 
