@@ -52,13 +52,13 @@ Cuando tengamos la aplicación instalada el siguiente paso es configurar _Kueski
    * **API pública:** `{{API KEY}}`
    * **API secreta:** `{{API SECRET}}`
 
-      <img width="800" alt="Imagen 4. Ejemplo paso 1" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/9cb520f7-1ced-469c-8683-3c4ed2007363">
+      <img width="300" alt="Imagen 4. Ejemplo paso 1" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6e098214-706b-40dd-9159-f46385868d7a">
 
       > _Imagen 4. Ejemplo paso 1_
 
 2. Dar click al botón **Ingresar**.
 
-   <img width="800" alt="Imagen 5. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/f9cc5020-455a-4f2f-83b6-7064537eb567">
+   <img width="300" alt="Imagen 5. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/d072c37f-c156-48f5-8dc2-5df87f7f0d51">
 
    > _Imagen 5. Ejemplo paso 2._
 
