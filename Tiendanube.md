@@ -30,7 +30,7 @@ Los requisitos para instalar el método de pago _Kueski Pay_ en Tiendanube son l
 
 Los siguientes pasos a seguir son necesarios para instalar la aplicación de _Kueski Pay_ en tu plataforma de Tiendanube y poder hacer uso de su método de pago.
 
-1. Buscar la aplicación _Kueski Pay_ en la tienda de aplicaciones de Tiendanube, puedes hacerlo directamente dando click a [este enlace](https://www.tiendanube.com.mx/tienda-aplicaciones-nube/kueski-pay).  
+1. Buscar la aplicación _Kueski Pay_ en la tienda de aplicaciones de Tiendanube, puedes hacerlo directamente dando click a [este enlace](https://www.tiendanube.com/mx/tienda-aplicaciones-nube/kueski-pay).  
 2. Dar click al botón **Instalar aplicación**.
 
    <img width="600" alt="Imagen 2. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/8f88693b-1da9-46e0-a053-6d2ae5567cda">
