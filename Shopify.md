@@ -1,396 +1,65 @@
-# Instalar método de pago Kueski Pay
-Los siguientes pasos a seguir son necesarios para instalar el método de pago Kueski Pay en la plataforma _Shopify_
-
-1. En la parte inferior izquierda, haz clic en **configuración**.
-2. En el menú de la izquierda, haz clic en **Pagos**.
-3. En la sección **Formas de pago admitidas**, haz clic en el botón **Agregar formas de pago**.
-4. En el campo **Buscar por formas de pago** escribe `Kueski`. <br>
-Te saldrá la opción de Kueski Pay.
-5. Haz clic en Kueski Pay.
-<img width="692" alt="Screen Shot 2022-04-28 at 14 54 13" src="https://user-images.githubusercontent.com/101224062/167010043-460876c3-7333-4e39-b07e-ab9dd91ea395.png">
+Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito.
 
-> **Imagen 1. Método de pago Kueski Pay**
+Para ofrecer Kueski Pay en tu comercio debes instalar su aplicación, en esta guía te diremos como.
 
-6. Haz clic en el botón **Activar**.
-<img width="674" alt="Screen Shot 2022-04-28 at 17 14 15" src="https://user-images.githubusercontent.com/101224062/167010449-b2450c33-2234-469d-8f61-44c95b590a8d.png">
+> [!IMPORTANT]
+> Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
 
-> **Imagen 2. Botón para activar el método de pago Kueski Pay**
-
-7. Haz clic en el botón **Conectar**.
-<img width="670" alt="Screen Shot 2022-05-02 at 17 22 38" src="https://user-images.githubusercontent.com/101224062/167010602-5cbd4c32-8b0e-49a3-8b1e-8374c7ebd704.png">
+# Antes de iniciar
+Los requisitos para instalar el método de pago _Kueski Pay_ en Shopify son los siguientes:
 
-> **Imagen 3. Botón para conectar con Kueski Pay**
+* Vender en moneda nacional (MXN).
+* Realizar envíos a México (MX).
+* Establecer el _Business address_ en México (MX) o Estados Unidos (USA).
 
-8. Cierra la página del formulario.
-9. Notifica a Kueski mediante un correo, que el formulario ya se completó. 
-10. Espera el correo por parte de Kueski notificando que el comercio se encuentra activo en la plataforma de Kueski.
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Es necesario que Kueski active el comercio en su plataforma antes de seguir con la guía, para que se active el botón del siguiente paso. 
+# Instalar aplicación de Kueski Pay
 
-11. Haz clic en el botón **Activar Kueski Pay: Compra sin tarjeta**. <br>
-Saldrá un mensaje con el texto _Kueski Pay: Compra sin tarjeta activado_.
-![Captura de Pantalla 2022-04-19 a la(s) 16 06 14 (1)](https://user-images.githubusercontent.com/101224062/167011659-a1f04479-6e24-4819-8d95-95e88461937d.png)
+Los siguientes pasos a seguir son necesarios para instalar la aplicación de _Kueski Pay_ en tu plataforma de Shopify y poder hacer uso de su método de pago.
 
-> **Imagen 4. Botón para activar Kueski Pay**
+1. Ingresar a tu panel de Shopify.
+2. En el menú del lado izquierdo, seguir el siguiente flujo **Configuración** -> **Pagos** -> **Formas de pago admitidas**.
+3. Dar click al botón **Agregar forma de pago**.
 
-**El método de pago Kueski Pay ha quedado instalado y activo en la plataforma Shopify.**
+   <img width="600" alt="Imagen 1. Ejemplo paso 2 y 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/ae1a1e77-c5de-4c5d-9065-1afb06fef17b">
 
-# Instala Widget de Kueski Pay (legacy)
-Los siguientes pasos a seguir son necesarios para instalar el widget _Kueski Pay_ en la plataforma de Shopify, para que sea visible desde la página de producto y carrito de compras.
+   > _Imagen 1. Ejemplo paso 2 y 3_
 
-## Antes de iniciar
-Los requisitos para instalar el método de pago Kueski Pay son los siguientes:
+4. Escribir la palabra `kueski` en la barra de búsqueda de la opción **Buscar por forma de pago**. <br>
+_Seleccionar la opción **Kueski Pay**._
 
-- La llave _API KEY_ provista por el equipo de Kueski antes de la integración. 
+5. Dar click a la opción **Kueski Pay: Compra sin tarjeta**.
 
-> :bulb: **TIP:**  
-> Tener a la mano la llave _API KEY_ proporcionada por el equipo de Kueski, ya que serán necesarias durante la integración. 
+   <img width="600" alt="Imagen 2. Ejemplo paso 4 y 5" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/5c92208e-a1e7-448f-b1e3-4506b115819d">
 
-## Instalación de widget en página de producto
-Para instalar el widget de Kueski Pay y sea visible en la página de producto es necesario seguir los siguientes pasos: 
+   > _Imagen 2. Ejemplo paso 4 y 5_
 
-1. Haz clic en el botón cerrar (X) para cerrar la página de configuración. <br>
-Se abrirá la página de inicio. 
-2. En el menú del lado izquierdo, sigue el siguiente flujo **Canales de venta** -> **Tienda online** -> **Temas**.
-3. Haz clic en el botón **Acciones**. <br>
-Se desplegará un menú.
-<img width="1783" alt="Screen Shot 2022-04-28 at 17 41 05" src="https://user-images.githubusercontent.com/101224062/167026436-3b821ce9-e1be-4468-86b5-91a5d5bebb99.png">
+6. Dar click al botón **Instalar**.
 
-> **Imagen 5. Menú del botón Acciones
+   <img width="600" alt="Imagen 3. Ejemplo paso 6" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/5b00326c-a858-4e74-8713-66eb57d77217">
 
-4. Haz clic en **Editar código**.
-5. En la columna de archivos, haz clic en la carpeta **Snippets**.
-6. Haz clic en **Agregar un nuevo snippet**. <br>
-Se abrirá un modal con el titulo **Agregar un nuevo fragmento de código**. 
-<img width="624" alt="Screen Shot 2022-04-27 at 14 21 33" src="https://user-images.githubusercontent.com/101224062/167026629-52b4c681-1063-4c31-818d-3ef7cc1e5fe1.png">
+   > _Imagen 3. Ejemplo paso 6_
 
-> **Imagen 6. Modal para asignar nombre al snippet
+7. Dar click al botón **Instalar**. <br>
+_Se abrirá una página con un formulario, cierre la página del formulario dado que Kueski ya cuenta con sus datos comerciales._
 
-7. En el campo **Crea un nuevo fragmento de código llamado** escribe `kp-product-page-snippet`.
-8. Haz clic en el botón **Crear fragmento de código**. <br>
-Se creará un archivo .liquid en blanco.
-9. Pega el siguiente código:
-```js
-<!-- Trigger/Open The Modal -->
-<kueskipay-widget
-     data-kpay-widget-type="product"
-     data-kpay-widget-font-size="15"
-     data-kpay-widget-text-align="left"
-     data-kpay-widget-amount="{{ product.price }}"
-     data-kpay-widget-product-name="{{ product.title }}">
-</kueskipay-widget>
-<script id="kpay-advertising-script"
-src="https://cdn.kueskipay.com/widgets.js?authorization={{API-KEY}}&sandbox=false&integration=shopify&version=v1.0">
-</script>
-<script type="">new KueskipayAdvertising().init()</script>
-```
+   <img width="600" alt="Imagen. Ejemplo paso 7" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/547d2e81-af64-4ddf-a32e-15e048105e85">
 
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Reemplaza el texto **API-KEY** por la llave _Public API Key_ proporcionada por el equipo de Kueski.
- 
-<img width="1270" alt="Screen Shot 2022-05-05 at 15 27 07" src="https://user-images.githubusercontent.com/101224062/167028459-2547d8e7-f32d-463f-b284-3ccb3f181495.png">
+   > _Imagen 4. Ejemplo paso 7_
 
-> **Imagen 6. Ejemplo de snippet con API-KEY en archivo kp-product-page-snippet.liquid**
+8. Notificar al personal de Kueski que proporcionó esta guía que la aplicación _Kueski Pay_ ya se instaló. 
 
-10. Haz clic en el botón **Guardar**. <br>
-Saldrá un mensaje con el texto _Asset saved_.
-11. En la columna de archivos haz clic en la carpeta **Sections**. 
-12. Abre el archivo **main-product.liquid**.
+9. Esperar el correo por parte de Kueski notificando que la tienda se encuentra activa en el sistema de Kueski.
+> [!CAUTION]
+> Es necesario que Kueski active la tienda en su sistema antes de seguir con la guía, para que se habilite el botón de **Activar** del siguiente paso. 
 
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> En caso de no encontrar tal archivo, trata con los siguientes: **main-product-footer.liquid** o **product-template.liquid**.<br>
-En caso de no existir ninguno de los archivos antes mencionados, contacta directamente a Kueski. 
+10. Dar click al botón **Activar**.
 
-12. Identifica en el código el siguiente fragmento:<br>
-`{%- if shop.taxes_included or shop.shipping_policy.body != blank -%} `
+    <img width="500" alt="Imagen 5. Ejemplo paso 10" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/adf06e39-cbff-41af-ba1d-93fbb430f1ff">
 
-<img width="1257" alt="Screen Shot 2022-05-04 at 16 36 33" src="https://user-images.githubusercontent.com/101224062/167029384-a69e9217-5395-41d4-9689-61a6cee017c3.png">
+    > _Imagen 5. Ejemplo paso 10_
 
-> **Imagen 7. Herramienta para identificar fragmento de código**
+> [!CAUTION]
+> No activar el **Modo de prueba** ya que causará errores en el funcionamiento de _Kueski Pay_.
 
-> :bulb: **TIP:**  
-> Usa el buscador para localizar el fragmento de código:<br>
-Mac: **cmd** + **f**
-Windows: **ctrl** + **f**
+🎉 **La aplicación de _Kueski Pay_ ya está configurada y lista para usar en el comercio.**
 
-13. Posiciona el cursor al inicio del código del paso anterior. 
-<img width="1267" alt="Screen Shot 2022-05-04 at 16 38 39" src="https://user-images.githubusercontent.com/101224062/167029728-93e18ccc-b0af-4aa0-b355-806eb9bf2de3.png">
-
-> **Imagen 8. Cursor al inicio de la línea de código**
-
-14. Da enter. <br>
-Quedará una línea en blanco.
-<img width="1264" alt="Screen Shot 2022-05-04 at 16 40 45" src="https://user-images.githubusercontent.com/101224062/167029818-8412d1d4-9ae3-4143-b0d3-870ab3ff6864.png">
-
-> **Imagen 9. Línea en blanco antes del fragmento de código**
-
-15. En la línea en blanco, copia el siguiente fragmento de código: <br>
-`{% include 'kp-product-page-snippet' %}`
-<img width="1264" alt="Screen Shot 2022-05-04 at 16 42 31" src="https://user-images.githubusercontent.com/101224062/167200952-c574a122-6304-4f73-a429-c4fb5cf8f0c8.png">
-
-> **Imagen 10. Fragmento de código posicionado**
-
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Si al terminar la instalación, se muestra el siguiente error: **Include usage not allowed in this context** será necesario cambiar el fragmento del paso **15** por el siguiente: `{% render 'kp-product-page-snippet' %}`
-
-16. Haz clic en el botón **Guardar**.
-
-**El widget está instalado y ya es visible en la página de producto.**
-
-## Instalación de widget en carrito de compras
-Para instalar el widget de Kueski Pay y sea visible en la página de carrito de compras es necesario seguir los siguientes pasos: 
-
-1. En la columna de archivos, haz clic en la carpeta de **Snippets**.
-2. Haz clic en **Agregar un nuevo snippet**. <br>
-Se abrirá un modal con el título **Agregar un nuevo fragmento de código**.
-<img width="624" alt="Screen Shot 2022-04-27 at 14 21 33" src="https://user-images.githubusercontent.com/101224062/167201976-a7840e06-9b23-4178-92c5-42aebb29b0eb.png">
-
-> **Imagen 11. Modal para agregar nombre al snippet**
-
-3. En el campo **Crea un nuevo fragmento de código llamado** escribe `kp-cart-page-snippet`
-4. Haz clic en el botón **Crear fragmento de código**. <br>
-Se creará un archivo _.liquid_ en blanco.
-5. Pega el siguiente código:
-
-```js
-<!-- Trigger/Open The Modal -->
-<kueskipay-widget
-     data-kpay-widget-type="cart"
-     data-kpay-widget-font-size="15"
-     data-kpay-widget-text-align="right"
-     data-kpay-widget-amount="{{ cart.total_price }}">
-</kueskipay-widget>
-<script id="kpay-advertising-script" 
-src="https://cdn.kueskipay.com/widgets.js?authorization={{APIKEY}}&sandbox=false&integration=shopify&version=v1.0">
-</script>
-<script type="">new KueskipayAdvertising().init()</script>
-```
-
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Reemplaza el texto **API-KEY** por la llave _Public API Key_ proporcionada por el equipo de Kueski.
- 
-<img width="1785" alt="Screen Shot 2022-05-04 at 16 47 53" src="https://user-images.githubusercontent.com/101224062/167202461-de4d9da7-d533-4152-9af4-955e34431e41.png">
-
-> **Imagen 12. Ejemplo de snippet con API-KEY en archivo kp-cart-page-snippet.liquid**
-
-6. Haz clic en el botón **Guardar**. <br>
-Saldrá un mensaje de texto diciendo _Asset saved_.
-7. En la carpeta **Sections** busca el archivo **main-cart-footer.liquid**
-8. Identifica en el código el siguiente fragmento: `<small class="tax-note caption-large rte">`
-
-<img width="1267" alt="Screen Shot 2022-05-04 at 16 52 10" src="https://user-images.githubusercontent.com/101224062/167202881-53025d2c-8bf1-448a-adbc-2e92ac24943d.png">
-
-> **Imagen 13. Herramienta para identificar fragmento de código**
-
-> :bulb: **TIP:**  
-> Usa el buscador para localizar el fragmento de código:<br>
-Mac: **cmd** + **f**
-Windows: **ctrl** + **f**
-
-9. Posiciona el cursor al inicio del código del paso anterior.
-<img width="1261" alt="Screen Shot 2022-05-04 at 16 54 12" src="https://user-images.githubusercontent.com/101224062/167203050-020c9dfd-aa20-4dc3-a3d4-f950c8ea2e57.png">
-
-> **Imagen 14. Cursor al inicio de la línea de código**
-
-10. Da enter. <br>
-Quedará una línea en blanco.
-<img width="1263" alt="Screen Shot 2022-05-04 at 16 56 04" src="https://user-images.githubusercontent.com/101224062/167203138-470fd586-04f9-41bf-b95b-80d95d3fbcf8.png">
-
-> **Imagen 15. Línea en blanco antes del fragmento de código**
-
-11. En la línea en blanco, copia el siguiente fragmento de código: `{% include 'kp-cart-page-snippet' %}`
-<img width="1259" alt="Screen Shot 2022-05-04 at 16 58 03" src="https://user-images.githubusercontent.com/101224062/167203302-0d4c39f8-b0e8-4eed-9982-6d8ffdf46bb2.png">
-
-> **Imagen 16. Fragmento de código posicionado**
-
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Si al terminar la instalación, se muestra el siguiente error: **Include usage not allowed in this context** será necesario cambiar el fragmento del paso **15** por el siguiente: `{% render 'kp-cart-page-snippet' %}`
-
-12. Haz clic en el botón **Guardar**.
-
-**El widget está instalado y ya es visible en la página de carrito de compras.**
-
-## Instalación de widget en modal de carrito de compras (cart-drawer)
-Para instalar el widget de Kueski Pay y sea visible en el modal de carrito de compras es necesario seguir los siguientes pasos:
-
-1. En la columna de archivos, haz clic en la carpeta de **Snippets**.
-2. Haz clic en **Agregar un nuevo snippet**. <br>
-Se abrirá un modal con el título **Agregar un nuevo fragmento de código**.
-<img width="624" alt="Screen Shot 2022-04-27 at 14 21 33" src="https://user-images.githubusercontent.com/101224062/167201976-a7840e06-9b23-4178-92c5-42aebb29b0eb.png">
-
-> **Imagen 17. Modal para agregar nombre al snippet**
-
-3. En el campo **Crea un nuevo fragmento de código llamado** escribe `kp-cart-drawer-snippet`
-4. Haz clic en el botón **Crear fragmento de código**. <br>
-Se creará un archivo _.liquid_ en blanco.
-5. Pega el siguiente código:
-
-```js
-<!-- Trigger/Open The Modal -->
-<kueskipay-widget
-    data-kpay-widget-type="cart"
-    data-kpay-widget-font-size="12"
-    data-kpay-widget-text-align="left"
-    data-kpay-widget-amount="{{ cart.total_price }}">
-</kueskipay-widget>
-<script
-    id="kpay-advertising-script"
-    defer
-    src="https://cdn.kueskipay.com/widgets.js?authorization={{APIKEY}}&sandbox=false&integration=shopify&version=v1.0"
-    onload="new KueskipayAdvertising().init()"
-></script>
-```
-
-> :warning: :heavy_exclamation_mark: **IMPORTANTE:**  
-> Reemplaza el texto **API-KEY** por la llave _Public API Key_ proporcionada por el equipo de Kueski.
-
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/ac4b5c8d-620d-4efc-871d-e6c4969d93bb)
-
-> **Imagen 18. Ejemplo de snippet con API-KEY en archivo kp-cart-drawer-snippet.liquid**
-
-6. Haz clic en el botón **Guardar**. <br>
-Saldrá un mensaje de texto diciendo _Asset saved_.
-7. En la carpeta **Snippets** busca el archivo **cart-drawer.liquid**
-8. Identifica en el código el siguiente fragmento: `cart__ctas`
-
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4742a3eb-5e11-421e-a134-57408ec247c9)
-
-> **Imagen 19. Herramienta para identificar fragmento de código**
-
-> :bulb: **TIP:**  
-> Usa el buscador para localizar el fragmento de código:<br>
-Mac: **cmd** + **f**
-Windows: **ctrl** + **f**
-
-9. Posiciona el cursor al inicio del código del paso anterior.
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/c76f8de4-f1b6-42dc-9dc9-73894b51ad16)
-
-> **Imagen 20. Cursor al inicio de la línea de código**
-
-10. Da enter. <br>
-Quedará una línea en blanco.
-
-11. En la línea en blanco, copia el siguiente fragmento de código:
-```js
-<div>{% render 'kp-cart-drawer-snippet' %}</div>
-```
-
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4a7fb8fa-df58-4648-8da3-a494012cc35e)
-
-> **Imagen 21. Fragmento de código posicionado**
-
-12. Haz clic en el botón **Guardar**.
-
-**El widget está instalado y ya es visible en el modal de carrito de compras.**
-
-# Instala Widget de Kueski Pay (app blocks)
-Los siguientes pasos a seguir son necesarios para instalar el widget _Kueski Pay_ en la plataforma de Shopify, para que sea visible desde la página de producto, carrito de compras y si la tienda lo soporta, en el modal del carrito de compras.
-
-## Antes de iniciar
-Para continuar con la instalación, es necesario obtener el dominio de "myshopify" de la tienda, por ejemplo: `mi-tiendita.myshopify.com`.<br>
-Esto será necesario para los enlaces de instalación en los siguientes pasos.
-
-## Habilitar la extensión para instalar el widget de Kueski Pay
-Para mostrar el widget en el editor de tema, es necesario activar la extensión desde la configuración del editor siguiendo estos pasos:
-
-1. Ingresar a la personalización del Tema Actual e ingresar a las Aplicaciones Integradas en la primera barra vertical de la izquierda, o bien, acceder al siguiente enlace (sustituyendo el valor de `<dominio-myshopify>`):<br>`https://<dominio-myshopify>/admin/themes/current/editor?context=apps&activateAppId=7d6d94e0-6ce7-439c-b75d-704e092d3cb9/widget-embed`
-2. Haz clic en el switch de la extensión de "Kueski Pay Widget" para habilitarlo.
-3. Haz clic en el botón de **Guardar**.
-
-<img width="530" alt="image" src="https://github.com/kueski-dev/Dev-Center/assets/108895988/2a19bea6-4b7c-4ea9-8dd4-398ef81c9f9d">
-
-> **Imagen 22. Switch para activar/desactivar la extensión del widget**
-
-## Instalación de widget en página de producto
-Para instalar el widget de Kueski Pay y sea visible en la página de producto es necesario seguir los siguientes pasos: 
-
-1. Acceder al siguiente enlace (sustituyendo el valor de `<dominio-myshopify>`):<br>`https://<dominio-myshopify>/admin/themes/current/editor?template=product&addAppBlockId=7d6d94e0-6ce7-439c-b75d-704e092d3cb9/widget&target=mainSection`
-2. Arrastra el bloque del widget a la sección deseada desde el menú lateral.
-3. Opcional: Al hacer clic en el bloque del widget puedes personalizar las opciones disponibles, como, el tamaño de fuente.
-4. Haz clic en el botón **Guardar**.
-
-<img width="1046" alt="image" src="https://github.com/kueski-dev/Dev-Center/assets/108895988/3f7ade36-6b34-4f4f-8d0f-d7ff524d4a29">
-
-> **Imagen 23. Bloque del widget en el editor**
-
-**El widget está instalado y ya es visible en la página de producto.**
-
-## Instalación de widget en carrito de compras
-Para instalar el widget de Kueski Pay y sea visible en la página de carrito de compras es necesario seguir los siguientes pasos: 
-
-1. Acceder al siguiente enlace (sustituyendo el valor de `<dominio-myshopify>`):<br>`https://<dominio-myshopify>/admin/themes/current/editor?template=cart&addAppBlockId=7d6d94e0-6ce7-439c-b75d-704e092d3cb9/widget&target=sectionId:cart-footer`
-2. Arrastra el bloque del widget a la sección deseada desde el menú lateral.
-3. Opcional: Al hacer clic en el bloque del widget puedes personalizar las opciones disponibles, como, el tamaño de fuente.
-4. Haz clic en el botón **Guardar**.
-
-<img width="1085" alt="image" src="https://github.com/kueski-dev/Dev-Center/assets/108895988/0fbd6382-fd9f-4842-89ec-fd1a8d1b69cf">
-
-> **Imagen 24. Bloque del widget en el editor**
-
-**El widget está instalado y ya es visible en la página de carrito de compras.**
-
-## Instalación de widget en modal de carrito de compras (cart-drawer)
-Para instalar el widget de Kueski Pay y sea visible en el modal de carrito de compras es necesario seguir los siguientes pasos:
-
-1. En la parte superior izquierda, abre el menú de opciones y haz clic en **Editar código**.
-
-<img width="488" alt="image" src="https://github.com/kueski-dev/Dev-Center/assets/108895988/ba194f34-79da-48d2-84f9-28190f9298b6">
-
-> **Imagen 25. Menú de opciones del editor**
-
-2. En la columna de archivos, haz clic en la carpeta de **Snippets**.
-3. Haz clic en **Agregar un nuevo snippet**. <br>
-Se abrirá un modal con el título **Agregar un nuevo fragmento de código**.
-<img width="624" alt="Screen Shot 2022-04-27 at 14 21 33" src="https://user-images.githubusercontent.com/101224062/167201976-a7840e06-9b23-4178-92c5-42aebb29b0eb.png">
-
-> **Imagen 26. Modal para agregar nombre al snippet**
-
-4. En el campo **Crea un nuevo fragmento de código llamado** escribe `kp-cart-drawer-snippet`
-5. Haz clic en el botón **Crear fragmento de código**. <br>
-Se creará un archivo _.liquid_ en blanco.
-6. Pega el siguiente código:
-
-```js
-<!-- cart-drawer: kueskipay-widget -->
-<kueskipay-widget
-    data-kpay-widget-type="cart"
-    data-kpay-widget-font-size="12"
-    data-kpay-widget-text-align="left"
-    data-kpay-widget-amount="{{ cart.total_price }}">
-</kueskipay-widget>
-```
-
-7. Haz clic en el botón **Guardar**. <br>
-Saldrá un mensaje de texto diciendo _Asset saved_.
-8. En la carpeta **Snippets** busca el archivo **cart-drawer.liquid**
-9. Identifica en el código el siguiente fragmento: `cart__ctas`
-
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4742a3eb-5e11-421e-a134-57408ec247c9)
-
-> **Imagen 27. Herramienta para identificar fragmento de código**
-
-> :bulb: **TIP:**  
-> Usa el buscador para localizar el fragmento de código:<br>
-Mac: **cmd** + **f**
-Windows: **ctrl** + **f**
-
-10. Posiciona el cursor al inicio del código del paso anterior.
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/c76f8de4-f1b6-42dc-9dc9-73894b51ad16)
-
-> **Imagen 28. Cursor al inicio de la línea de código**
-
-11. Da enter. <br>
-Quedará una línea en blanco.
-
-12. En la línea en blanco, copia el siguiente fragmento de código:
-```js
-<div>{% render 'kp-cart-drawer-snippet' %}</div>
-```
-
-![image](https://github.com/kueski-dev/Dev-Center/assets/108895988/4a7fb8fa-df58-4648-8da3-a494012cc35e)
-
-> **Imagen 29. Fragmento de código posicionado**
-
-13. Haz clic en el botón **Guardar**.
-
-**El widget está instalado y ya es visible en el modal de carrito de compras.**
