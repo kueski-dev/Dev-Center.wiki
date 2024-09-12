@@ -22,6 +22,10 @@ The following steps are necessary to install the _Kueski Pay_ module on your Pre
 
 3. Click the **Upload a Module** button. <br>
 _A modal will open to select the file._
+   
+![install-module-prestashops](https://github.com/user-attachments/assets/293a63b3-bba4-44cb-a648-f6d4fca54109)
+
+  
 
    <img width="800" alt="Imagen 1. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6a093638-a5c1-47eb-8969-0f3621457d0c">
 
