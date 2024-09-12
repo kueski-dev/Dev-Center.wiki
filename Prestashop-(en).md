@@ -11,7 +11,7 @@ The requirements to install the _Kueski Pay_ payment method in PrestaShop are as
 * Download the _Kueski Pay_ module from the PrestaShop Marketplace. You can do this derectly by clicking on this [link](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html)
 
 > [!TIP]
-> Keep your **API KEY** and **API SECRET** provided by the Kueski team handy, as they will be requested during the [Configure Kueski Pay module section](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(En)#configure-the-kueski-pay-module).
+> Keep your **API KEY** and **API SECRET** provided by the Kueski team handy, as they will be requested during the [Configure Kueski Pay module section](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(en)#configure-the-kueski-pay-module).
 
 # Install the Kueski Pay Module
 The following steps are necessary to install the _Kueski Pay_ module on your PrestaShop platform and start using its payment method:
@@ -78,7 +78,7 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 The following steps are necessary to configre the Kueski Pay widget on the PrestaShop platform.
 
 > [!NOTE]
-> The Kueski Pay widget will automatically be visible after completing the steps in the [Configure the Kueski Pay Module](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(En)#configure-the-kueski-pay-module) on the product page, shopping cart and checkout.
+> The Kueski Pay widget will automatically be visible after completing the steps in the [Configure the Kueski Pay Module](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(en)#configure-the-kueski-pay-module) on the product page, shopping cart and checkout.
 
 1. Access the configuration of the _Kueski Pay_ module in PrestaShop:
    * _Log in to your PrestaShop dashboard._
