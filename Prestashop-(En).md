@@ -69,7 +69,7 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 
      > _Example of step 3_
 
-4. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
+4. Click the **Save changes button** located at the bottom.
 
 :tada: **El módulo de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
 
