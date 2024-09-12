@@ -34,7 +34,7 @@ _The installation will start automatically._
 > The file you upload must be in **.zip** format.<br>
 > If the file was unzipped when downloaded, it must be compressed again before uploading it to PrestaShop.
 
-:white_check_mark: **El módulo de _Kueski Pay_ está instalado.**
+:white_check_mark: **The _Kueski Pay_ module is now installed.**
 
 # Configurar módulo de Kueski Pay
 
