@@ -85,11 +85,11 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
    * _In the left-hand menu, follow this path: **Modules** -> **Module Manager** -> **Payment**._ 
    * _Click the **Configure** button in the **Kueski Pay** section._
 
-2. Llenar los campos con la siguiente información:
-   * **Color del widget**: `Negro`
-   * **Color del widget en el carrito**: `Negro`
-   * **Color del widget en el checkout**: `Negro`
-     > En dado caso que el tema de tu tienda sea de color negro deberás de seleccionar `Blanco` en los tres campos anteriores.
+2. Fill in the fields with the following infomation:
+   * **Widget Color**: `Negro`
+   * **Widget Color in cart**: `Black`
+   * **Widget color in checkout**: `Black`
+     > If your store's theme is black, you should select `White` in all three fields.
    * **Tamaño de fuente del widget**: `12px`
      > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_, puedes elegir entre `12px`, `14px` y `16px`. El valor por default es `12px`
    * **Alineación del texto**: `Izquierda`
