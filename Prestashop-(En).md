@@ -1,4 +1,4 @@
-Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito.
+Kueski Pay is a payment method where you have the option to buy now and pay later in convenient biweekly installments, without the need to have a credit card.
 
 Para ofrecer Kueski Pay en tu comercio debes instalar su módulo, en esta guía te diremos como.
 
