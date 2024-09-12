@@ -36,9 +36,9 @@ _The installation will start automatically._
 
 :white_check_mark: **The _Kueski Pay_ module is now installed.**
 
-# Configurar módulo de Kueski Pay
+# Configure the Kueski Pay Module
 
-Cuando tengamos el módulo instalado el siguiente paso es configurar _Kueski Pay_.
+Once the module is installed, the next step is to configure _Kueski Pay_.
 
 1. Dar click al botón **Configurar**.
 
