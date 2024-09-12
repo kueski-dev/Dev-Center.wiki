@@ -80,10 +80,10 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
 > [!NOTE]
 > The Kueski Pay widget will automatically be visible after completing the steps in the [Configure the Kueski Pay Module](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(En)#configure-the-kueski-pay-module) on the product page, shopping cart and checkout.
 
-1. Ingresar a la configuración del módulo de _Kueski Pay_ en PrestaShop:
-   * _Ingresar a tu panel de PrestaShop._
-   * _En el menú del lado izquierdo, seguir el siguiente flujo **Módulos** -> **Administrador de módulos** -> **Payment**._ 
-   * _Dar click al botón **Configurar** en la sección **Kueski Pay**._
+1. Access the configuration of the _Kueski Pay_ module in PrestaShop:
+   * _Log in to your PrestaShop dashboard._
+   * _In the left-hand menu, follow this path: **Modules** -> **Module Manager** -> **Payment**._ 
+   * _Click the **Configure** button in the **Kueski Pay** section._
 
 2. Llenar los campos con la siguiente información:
    * **Color del widget**: `Negro`
