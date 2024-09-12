@@ -90,10 +90,10 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
    * **Widget Color in cart**: `Black`
    * **Widget color in checkout**: `Black`
      > If your store's theme is black, you should select `White` in all three fields.
-   * **Tamaño de fuente del widget**: `12px`
-     > Esta opción es para definir el tamaño del texto del widget _Kueski Pay_, puedes elegir entre `12px`, `14px` y `16px`. El valor por default es `12px`
-   * **Alineación del texto**: `Izquierda`
-     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `Izquierda` y `Derecha`. El valor por default es `Izquierda`
+   * **Widget font size**: `12px`
+     > This option is for defining the text size of the _Kueski Pay_ widget, you can choose between `12px`, `14px` and `16px`. The default value is `12px`
+   * **Text alignment**: `Left`
+     > This option is for defining the text alignment of the _Kueski Pay_ widget, you can choose between `Left` and `Right`. The default value is `Left`
 
      <img width="1000" alt="Imagen 1. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/27a9765d-846b-426a-a2c3-bfe3e24fc966">
 
