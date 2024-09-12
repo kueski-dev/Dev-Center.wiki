@@ -18,10 +18,10 @@ The following steps are necessary to install the _Kueski Pay_ module on your Pre
 
 1. Log in to your PrestaShop dashboard.
 
-2. In the left-hand menu, follow this path **Modules** -> **Administrador de módulos**. 
+2. In the left-hand menu, follow this path **Modules** -> **Module Manager**. 
 
-3. Dar click al botón **Subir un módulo**. <br>
-_Se abrirá un modal para seleccionar el archivo._
+3. Click the **Upload a Module** button. <br>
+_A modal will open to select the file._
 
    <img width="800" alt="Imagen 1. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6a093638-a5c1-47eb-8969-0f3621457d0c">
 
