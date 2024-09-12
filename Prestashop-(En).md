@@ -31,8 +31,8 @@ _A modal will open to select the file._
 _The installation will start automatically._
 
 > [!IMPORTANT]
-> El archivo que se sube tiene que ser en formato **.zip** <br>
-> Si el archivo se descomprimió al descargarse, es necesario comprimirlo de nuevo antes de subirlo a PrestaShop.
+> The file you upload must be in **.zip** format.<br>
+> If the file was unzipped when downloaded, it must be compressed again before uploading it to PrestaShop.
 
 :white_check_mark: **El módulo de _Kueski Pay_ está instalado.**
 
