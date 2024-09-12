@@ -27,8 +27,8 @@ _A modal will open to select the file._
 
    > _Example of step 3_
 
-4. Seleccionar el archivo del módulo de _Kueski Pay_<br>
-_La instalación iniciará automáticamente._
+4. Select the_Kueski Pay_ module file.<br>
+_The installation will start automatically._
 
 > [!IMPORTANT]
 > El archivo que se sube tiene que ser en formato **.zip** <br>
