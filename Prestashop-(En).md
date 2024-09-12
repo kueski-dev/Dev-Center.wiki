@@ -59,11 +59,11 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 3. Fill in the fields with the following information:
    * **API KEY**: `{{API KEY}}`
    * **API SECRET**: `{{API SECRET}}`
-   * **Activar Sandbox**: `No`
-   * **Estado de una Orden Aceptada**: `Pago aceptado`
-   * **Estado de una Orden con Error o Pago Inválido**: `Error en pago`
-   * **Activar Log**: `Sí`
-     > Este toggle es necesario que este activo. Permite ver los logs en caso de haber un error.
+   * **Activate Sandbox**: `No`
+   * **Order Accepted Status**: `Payment Accepted`
+   * **Order error or Invalid Payment Status**: `Payment Error`
+   * **Activate Log**: `Yes`
+     > This toggle needs to be active. It allows viewing logs in case of an error
 
      <img width="800" alt="Imagen 4. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/50baac2f-ba6a-421b-a031-a74f0a590b63">
 
