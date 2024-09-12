@@ -97,7 +97,7 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
 
      <img width="1000" alt="Imagen 1. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/27a9765d-846b-426a-a2c3-bfe3e24fc966">
 
-     > _Imagen 1. Ejemplo paso 2_
+     > _Example of step 2_
 
 3. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
 
