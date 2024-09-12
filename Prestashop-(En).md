@@ -99,8 +99,8 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
 
      > _Example of step 2_
 
-3. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
+3. Click the **Save changes** button located at the bottom.
 
-✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
+✅ **The _Kueski Pay_ widget is now visible with the selected configuration.**
 
 
