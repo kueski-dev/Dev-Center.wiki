@@ -44,7 +44,7 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 
    <img width="400" alt="Example step 1" src="https://github.com/user-attachments/assets/feba1b2f-efbb-440d-87b9-652fe93bb042">
 
-   > _Imagen 2. Ejemplo paso 1_
+   > _Example Step 1_
 
 2. Mandar el URL de conciliación del campo **Notificaciones** al personal de Kueski que proporcionó esta guía de instalación.
 
