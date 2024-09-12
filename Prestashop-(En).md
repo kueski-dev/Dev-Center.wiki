@@ -13,7 +13,7 @@ The requirements to install the _Kueski Pay_ payment method in PrestaShop are as
 > [!TIP]
 > Keep your **API KEY** and **API SECRET** provided by the Kueski team handy, as they will be requested during the [Configure Kueski Pay module section](https://github.com/kueski-dev/Dev-Center/wiki/Prestashop-(En)#configurar-módulo-de-kueski-pay).
 
-# Instalar módulo de Kueski Pay
+# Install the Kueski Pay Module
 Los siguientes pasos a seguir son necesarios para instalar el módulo de _Kueski Pay_ en tu plataforma de PrestaShop y poder hacer uso de su método de pago.
 
 1. Ingresar a tu panel de PrestaShop.
