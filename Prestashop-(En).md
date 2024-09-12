@@ -3,7 +3,7 @@ Kueski Pay is a payment method where you have the option to buy now and pay late
 To offer Kueski Pay in your store, you need to install its module, and this guide will show you how.
 
 > [!IMPORTANT]
-> Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
+> Please note that to use Kueski Pay as a payment method, you must be registered as Kueski Pay Merchant. If you haven't done so yet, click [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
 
 # Antes de iniciar
 Los requisitos para instalar el método de pago _Kueski Pay_ en PrestaShop son los siguientes:
