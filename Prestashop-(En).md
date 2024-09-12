@@ -5,8 +5,8 @@ To offer Kueski Pay in your store, you need to install its module, and this guid
 > [!IMPORTANT]
 > Please note that to use Kueski Pay as a payment method, you must be registered as Kueski Pay Merchant. If you haven't done so yet, click on this [link](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
 
-# Antes de iniciar
-Los requisitos para instalar el método de pago _Kueski Pay_ en PrestaShop son los siguientes:
+# Before You Start
+The requirements to install the _Kueski Pay_ payment method in PrestaShop are as follows:
 
 * Descargar el módulo de _Kueski Pay_ en el Marketplace de PrestaShop, puedes hacerlo directamente dando click a [este enlace](https://addons.prestashop.com/es/pago-tarjeta-carteras-digitales/51986-kueski-pay-compra-a-plazos-y-sin-tarjeta.html)
 
