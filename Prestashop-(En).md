@@ -67,7 +67,7 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 
      <img width="800" alt="Imagen 4. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/50baac2f-ba6a-421b-a031-a74f0a590b63">
 
-     > _Imagen 4. Ejemplo paso 3_
+     > _Example of step 3_
 
 4. Dar click al botón **Guardar cambios** ubicado en la parte inferior.
 
