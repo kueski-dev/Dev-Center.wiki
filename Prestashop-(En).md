@@ -46,17 +46,17 @@ Once the module is installed, the next step is to configure _Kueski Pay_.
 
    > _Example of step 1_
 
-2. Mandar el URL de conciliación del campo **Notificaciones** al personal de Kueski que proporcionó esta guía de instalación.
+2. Provide the conciliation URL in the **Notifications** field to your _Kueski_ staff who provided this installation guide.
 
      <img width="400" alt="Imagen 3. Ejemplo paso 2" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6522d306-aaf0-46c7-ba8b-e4da09603d43">
 
-     > _Imagen 3. Ejemplo paso 2_
+     > _Example of step 2_
 
 > [!CAUTION]
-> Es necesario que Kueski tenga tu URL de conciliación, ya que es necesario para el correcto funcionamiento del método de pago.
+> It is necessary that _Kueski_ has your conciliation URL, as it is required for the correct functioning of the payment method.
 
 
-3. Llenar los campos con la siguiente información:
+3. Fill in the fields with the following information:
    * **API KEY**: `{{API KEY}}`
    * **API SECRET**: `{{API SECRET}}`
    * **Activar Sandbox**: `No`
