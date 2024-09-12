@@ -1,6 +1,6 @@
 Kueski Pay is a payment method where you have the option to buy now and pay later in convenient biweekly installments, without the need to have a credit card.
 
-Para ofrecer Kueski Pay en tu comercio debes instalar su módulo, en esta guía te diremos como.
+To offer Kueski Pay in your store, you need to install its module, and this guide will show you how.
 
 > [!IMPORTANT]
 > Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
