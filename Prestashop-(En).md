@@ -40,7 +40,7 @@ _The installation will start automatically._
 
 Once the module is installed, the next step is to configure _Kueski Pay_.
 
-1. Dar click al botón **Configurar**.
+1. Click the **Configure** button.
 
    <img width="400" alt="Imagen 2. Ejemplo paso 1" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/890ad5dd-0aee-47f7-ae15-c181a5f14256">
 
