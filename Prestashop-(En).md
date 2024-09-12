@@ -27,7 +27,7 @@ _A modal will open to select the file._
 
   
 
-   <img width="800" alt="Imagen 1. Ejemplo paso 3" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/6a093638-a5c1-47eb-8969-0f3621457d0c">
+   <img width="800" alt="Example" src="https://github.com/user-attachments/assets/293a63b3-bba4-44cb-a648-f6d4fca54109">
 
    > _Imagen 1. Ejemplo paso 3_
 
