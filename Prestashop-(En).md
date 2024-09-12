@@ -25,7 +25,7 @@ _A modal will open to select the file._
 
    <img width="800" alt="Example" src="https://github.com/user-attachments/assets/293a63b3-bba4-44cb-a648-f6d4fca54109">
 
-   > _Imagen 1. Ejemplo paso 3_
+   > _Example of step 3_
 
 4. Seleccionar el archivo del módulo de _Kueski Pay_<br>
 _La instalación iniciará automáticamente._
