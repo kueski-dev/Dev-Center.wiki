@@ -86,7 +86,7 @@ The following steps are necessary to configre the Kueski Pay widget on the Prest
    * _Click the **Configure** button in the **Kueski Pay** section._
 
 2. Fill in the fields with the following infomation:
-   * **Widget Color**: `Negro`
+   * **Widget Color**: `Black`
    * **Widget Color in cart**: `Black`
    * **Widget color in checkout**: `Black`
      > If your store's theme is black, you should select `White` in all three fields.
