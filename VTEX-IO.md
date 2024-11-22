@@ -254,6 +254,33 @@ El activador quedó referenciado al HTML recién creado.
 ![Captura de Pantalla 2022-04-05 a la(s) 11 36 13](https://user-images.githubusercontent.com/101224062/163467691-62f61058-8cad-4c37-a6a0-990ac7150dac.png)
 > Imagen 7. Botón para desplegar configuraciones
 
+# Instalar widget de Kueski Pay
+
+Los siguientes pasos a seguir son necesarios para instalar el widget de _Kueski Pay_ en tu plataforma de VTEX IO, para que sea visible en la página de producto.
+
+1. Iniciar sesión en **VTEX IO CLI**
+2. Instalar la aplicación **Kueski Pay Widget** con el siguiente comando:
+   ```
+   vtex install kueskipaypartnermx.kueskipaywidget@2.0.0
+   ```
+3. En el menú del lado derecho, seguir el siguiente flujo **Apps** -> **My Apps** -> **INSTALLED APPS**
+4. Dar click al botón **Settings**, en la aplicación **Kueski Pay Widget**.
+5. Llenar los campos con la siguiente información:
+
+   * **Kueski Pay Public-API-KEY**: `{{API KEY}}`
+   * **Environment**: `Productivo`
+   * **Text Align**: `left`
+     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `left` y `right`. El valor por default es `left`.
+
+6. Dar click al botón **Guardar**.
+7. Invocar el bloque `kueski-widget-v2` en la página de producto.
+8. Guardar los cambios.
+
+✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
+
+
+
+
  
 
 
