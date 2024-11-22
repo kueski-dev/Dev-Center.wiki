@@ -7,7 +7,7 @@ Los contenidos que se incluyen en esta guía son los siguientes:
 - [Instalar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#instalar-plugin-de-kueski-pay)
   - [Configurar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#configurar-plugin-de-kueski-pay)
   - [Configurar widget](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#configurar-widget-de-kueski-pay)
-- [Actualizar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#actualizar-plugin)
+- [Actualizar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#actualizar-plugin-de-kueski-pay)
 
 
 # Antes de iniciar
