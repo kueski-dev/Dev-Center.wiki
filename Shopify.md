@@ -1,9 +1,15 @@
-Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito.
+Kueski Pay es un método de pago donde tienes la opción de comprar ahora y pagar después en cómodas quincenas, sin la necesidad de tener una tarjeta de crédito. :seedling:
 
-Para ofrecer Kueski Pay en tu comercio debes instalar su aplicación, en esta guía te diremos como.
+Para ofrecer Kueski Pay en tu tienda en línea debes instalar su aplicación, en esta guía encontrarás la información necesaria para completar la instalación. <br>
+Los contenidos que se incluyen en esta guía son los siguientes:
 
-> [!IMPORTANT]
-> Recuerda que para poder utilizar Kueski Pay como medio de pago, es necesario que estés afiliado como comercio de Kueski Pay. Si aún no lo has hecho, da click en [este enlace](https://www.kueskipay.com/para-comercios/como-funciona#registra-a-tu-comercio).
+- [Antes de iniciar](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#antes-de-iniciar)
+- [Instalar aplicación](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#instalar-aplicaci%C3%B3n-de-kueski-pay)
+- [Instalar widget](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#instalar-widget-de-kueski-pay)
+  - [Activar aplicación Kueski Pay Widget](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#activar-aplicaci%C3%B3n-kueski-pay-widget)
+  - [Agregar Widget a la página de producto](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#agregar-widget-p%C3%A1gina-de-producto)
+  - [Agregar widget a la página de carrito](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#agregar-widget-p%C3%A1gina-de-carrito)
+- [Personalizar widget](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#personalizar-widget-de-kueski-pay)
 
 # Antes de iniciar
 Los requisitos para instalar el método de pago _Kueski Pay_ en Shopify son los siguientes:
