@@ -4,7 +4,7 @@ Para ofrecer Kueski Pay en tu tienda en línea debes instalar su aplicación, en
 Los contenidos que se incluyen en esta guía son los siguientes:
 
 - [Antes de iniciar](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#antes-de-iniciar)
-- [Instalar aplicación](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#instalar-aplicaci%C3%B3n-de-kueski-pay)
+- [Instalar aplicación (método de pago)](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#instalar-aplicaci%C3%B3n-de-kueski-pay)
 - [Instalar widget](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#instalar-widget-de-kueski-pay)
   - [Activar aplicación Kueski Pay Widget](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#activar-aplicaci%C3%B3n-kueski-pay-widget)
   - [Agregar Widget a la página de producto](https://github.com/kueski-dev/Dev-Center/wiki/Shopify#agregar-widget-p%C3%A1gina-de-producto)
@@ -78,8 +78,8 @@ Los siguientes pasos a seguir son necesarios para instalar el widget de _Kueski 
 Para mostrar la aplicación **Kueski Pay Widget** en el editor de tema, es necesario activar la aplicación desde la configuración del editor.
 
 > [!IMPORTANT]
-> La aplicación **Kueski Pay Widget** solo es compatible con temas Online Store 2.0 <br>
-> Consulta cómo puedes actualizar tu tema dando click en [este enlace.](https://help.shopify.com/es/manual/online-store/themes/managing-themes/upgrading-themes)
+> **La aplicación Kueski Pay Widget solo es compatible con temas Online Store 2.0** <br>
+> **Consulta cómo puedes actualizar tu tema dando click en [este enlace.](https://help.shopify.com/es/manual/online-store/themes/managing-themes/upgrading-themes)**
 
 1. Ingresar a tu panel de Shopify.
 2. Acceder al editor de temas:
@@ -108,7 +108,7 @@ _Una vez instalada la aplicación podemos agregar el widget en la página de pro
 ## Agregar Widget Página de producto
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones es necesario activar la aplicación **Kueski Pay Widget**. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)
+> **Para continuar con las siguientes instrucciones es necesario activar la aplicación Kueski Pay Widget. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)**
 
 1. Ingresar a tu panel de Shopify.
 2. Acceder al editor de temas:
@@ -148,7 +148,7 @@ _En el menú superior, seguir el siguiente flujo **Página de inicio** -> **Prod
 ## Agregar widget Página de carrito
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones es necesario activar la aplicación **Kueski Pay Widget**. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)
+> **Para continuar con las siguientes instrucciones es necesario activar la aplicación Kueski Pay Widget. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)**
 
 1. Ingresar a tu panel de Shopify.
 2. Acceder al editor de temas:
@@ -194,7 +194,7 @@ _En el menú superior, seguir el siguiente flujo **Página de inicio** -> **Carr
 Los siguientes pasos a seguir son para personalizar el widget _Kueski Pay_ en la plataforma de Shopify.
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones es necesario activar la aplicación **Kueski Pay Widget**. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)
+> **Para continuar con las siguientes instrucciones es necesario activar la aplicación Kueski Pay Widget. Si aún no lo has hecho, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/Shopify/#activar-aplicación-kueski-pay-widget)**
 
 1. Ingresar a tu panel de Shopify.
 2. Acceder al editor de temas:
