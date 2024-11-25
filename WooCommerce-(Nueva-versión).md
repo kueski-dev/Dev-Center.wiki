@@ -54,7 +54,7 @@ Los siguientes pasos a seguir son necesarios para instalar el plugin de _Kueski 
 ## Configurar plugin de Kueski Pay
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).
+> **Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).**
 
 Cuando tengamos el plugin instalado el siguiente paso es configurar _Kueski Pay_.
 
@@ -86,7 +86,7 @@ Cuando tengamos el plugin instalado el siguiente paso es configurar _Kueski Pay_
 ## Configurar widget de Kueski Pay
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).
+> **Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).**
 
 Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la plataforma de WooCommerce. 
 
@@ -127,7 +127,7 @@ Los siguientes pasos a seguir son para configurar el widget _Kueski Pay_ en la p
 # Actualizar plugin de Kueski Pay
 
 > [!IMPORTANT]
-> Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).
+> **Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).**
 
 En caso de tener el plugin instalado y desactualizado, será necesario seguir los siguientes pasos:
 
