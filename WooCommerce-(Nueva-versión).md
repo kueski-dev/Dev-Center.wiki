@@ -4,7 +4,7 @@ Para ofrecer Kueski Pay en tu tienda en línea debes instalar su plugin, en esta
 Los contenidos que se incluyen en esta guía son los siguientes:
 
 - [Antes de iniciar](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#antes-de-iniciar)
-- [Instalar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#instalar-plugin-de-kueski-pay)
+- [Instalar plugin (método de pago)](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#instalar-plugin-de-kueski-pay)
   - [Configurar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#configurar-plugin-de-kueski-pay)
   - [Configurar widget](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#configurar-widget-de-kueski-pay)
 - [Actualizar plugin](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versi%C3%B3n)#actualizar-plugin-de-kueski-pay)
@@ -56,7 +56,7 @@ Los siguientes pasos a seguir son necesarios para instalar el plugin de _Kueski 
 > [!IMPORTANT]
 > **Para continuar con las siguientes instrucciones, es necesario que el plugin de _Kueski Pay_ sea igual o mayor a la versión `2.3.2`. Si aún no has hecho la actualización, da click en [este enlace](https://github.com/kueski-dev/Dev-Center/wiki/WooCommerce-(Nueva-versión)#instalar-plugin-de-kueski-pay).**
 
-Cuando tengamos el plugin instalado el siguiente paso es configurar _Kueski Pay_.
+Cuando tengamos el plugin **KueskiPay Gateway** instalado el siguiente paso es configurar el método de pago.
 
 1. Dar click a la opción **Configuración** en el plugin **KueskiPay Gateway.**
 
