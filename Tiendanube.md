@@ -4,7 +4,7 @@ Para ofrecer Kueski Pay en tu tienda en línea debes instalar su aplicación, en
 Los contenidos que se incluyen en esta guía son los siguientes:
 
 - [Antes de iniciar](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#antes-de-iniciar)
-- [Instalar aplicación](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#instalar-aplicaci%C3%B3n-de-kueski-pay)
+- [Instalar aplicación (método de pago)](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#instalar-aplicaci%C3%B3n-de-kueski-pay)
   - [Configurar aplicación](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#configurar-aplicaci%C3%B3n-de-kueski-pay)
 - [Configurar widget](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#configurar-widget-de-kueski-pay)
 
@@ -48,8 +48,8 @@ Los siguientes pasos a seguir son necesarios para instalar la aplicación de _Ku
 
 Una vez aceptados los permisos se abrirá la pantalla de configuración de _Kueski Pay_. 
 
-# Configurar aplicación de Kueski Pay
-Cuando tengamos la aplicación instalada el siguiente paso es configurar _Kueski Pay_.
+## Configurar aplicación de Kueski Pay
+Cuando tengamos la aplicación _Kueski Pay_ instalada el siguiente paso es configurar el método de pago.
 
 1. Llena los campos con la siguiente información:
    * **API pública:** `{{API KEY}}`
