@@ -24,7 +24,7 @@ Los requisitos para instalar el método de pago _Kueski Pay_ en Tiendanube son l
   * Dar click al botón **Guardar** ubicado en la parte superior o inferior. 
 
 > [!CAUTION]
-> Es indispensable configurar las _Opciones del checkout_ de tu Tiendanube para que el método de pago _Kueski Pay_ se muestre en el checkout.
+> **Es indispensable configurar las _Opciones del checkout_ de tu Tiendanube para que el método de pago _Kueski Pay_ se muestre en el checkout.**
 
 > [!TIP]
 > Tener a la mano la llave **API KEY** y **API SECRET** proporcionada por el equipo de Kueski, ya que serán solicitadas durante la sección [Configurar aplicación de Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/Tiendanube#configurar-aplicación-de-kueski-pay).
@@ -49,7 +49,7 @@ Los siguientes pasos a seguir son necesarios para instalar la aplicación de _Ku
 Una vez aceptados los permisos se abrirá la pantalla de configuración de _Kueski Pay_. 
 
 ## Configurar aplicación de Kueski Pay
-Cuando tengamos la aplicación _Kueski Pay_ instalada el siguiente paso es configurar el método de pago.
+Cuando tengamos la aplicación **Kueski Pay** instalada el siguiente paso es configurar el método de pago.
 
 1. Llena los campos con la siguiente información:
    * **API pública:** `{{API KEY}}`
