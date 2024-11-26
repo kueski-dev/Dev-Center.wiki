@@ -263,17 +263,33 @@ Los siguientes pasos a seguir son necesarios para instalar el widget de _Kueski 
    ```
    vtex install kueskipaypartnermx.kueskipaywidget@2.0.0
    ```
-3. En el menú del lado derecho, seguir el siguiente flujo **Apps** -> **My Apps** -> **INSTALLED APPS**
-4. Dar click al botón **Settings**, en la aplicación **Kueski Pay Widget**.
+3. En el menú del lado derecho, seguir el siguiente flujo **Apps** -> **Gestión de aplicaciones** -> **Instaladas**
+4. Dar click al botón **Configuración**, en la aplicación **Kueski widget**.
+
+   <img width="600" alt="Imagen 1. Ejemplo paso 3 y 4" src="https://github.com/user-attachments/assets/b157399b-dd6b-4ca0-8a50-4fb975188e02">
+  
+   > _Imagen 2. Ejemplo paso 3 y 4_
+
 5. Llenar los campos con la siguiente información:
 
    * **Kueski Pay Public-API-KEY**: `{{API KEY}}`
    * **Environment**: `Productivo`
+     > Esta opción es para definir el ambiente correspondiente al valor Public-API-KEY, puedes elegir entre `Productivo` y `Pruebas`. 
    * **Text Align**: `left`
-     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `left` y `right`. El valor por default es `left`.
+     > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `left`, `center` y `right`. El valor por default es `left`.
 
 6. Dar click al botón **Guardar**.
+
+   <img width="500" alt="Imagen 2. Ejemplo paso 5 y 6" src="https://github.com/user-attachments/assets/9c717571-bf29-46ee-92df-304ee6846bf7">
+  
+   > _Imagen 2. Ejemplo paso 5 y 6_
+
 7. Invocar el bloque `kueski-widget-v2` en la página de producto.
+
+   <img width="600" alt="Imagen 3. Ejemplo paso 7" src="https://github.com/user-attachments/assets/45a76c61-4ea6-47dd-8e66-99d5759e5c8e">
+  
+   > _Imagen 3. Ejemplo paso 7_
+
 8. Guardar los cambios.
 
 ✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
