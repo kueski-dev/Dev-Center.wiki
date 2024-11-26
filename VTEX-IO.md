@@ -180,79 +180,90 @@ Ejemplo: `sandbox_vtexappkey-kueskipaypartnermx-RGJLWD_9be341br-49c1-4e32-8ga7-e
 
 🎉 **El método de pago de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
 
-# Configura KueskiPay en el checkout con Google Tag Manager
+# Personalizar Kueski Pay en el checkout
 
-1. Entra a tu cuenta de [Google Tag Manager](http://www.google.com/tagmanager/)
-2. Haz clic en el botón de configuración (<img width="60" alt="Screen Shot 2022-04-14 at 14 10 00" src="https://user-images.githubusercontent.com/101224062/163467902-f72154a7-af78-4f9e-9244-7d00804a8eac.png">
-). <br>
-Aparecerá un menú.
-3. Haz clic en la pestaña **Espacio de trabajo**.
-<img width="185" alt="Screen Shot 2022-04-14 at 14 11 29" src="https://user-images.githubusercontent.com/101224062/163468071-e1db863a-b474-4b1c-98e1-856296c9baa4.png">
+1. Ingresar a tu cuenta de [Google Tag Manager](http://www.google.com/tagmanager/)
+2. Seleccionar el contenedor.
+3. En la sección **Espacio de trabajo**, dar click a la opción **Añadir nueva etiqueta**.
 
-4. Haz clic en el botón **Añadir nueva etiqueta**.<br>
-Se desplegará una página para configurar la etiqueta. 
-![Captura de Pantalla 2022-04-05 a la(s) 11 17 06](https://user-images.githubusercontent.com/101224062/163468120-cfcd9f96-2066-47d0-82ec-a3cbc3a6694c.png) <br>
-> Imagen 1. Botón para añadir etiquetas
+   <img width="600" alt="Imagen 1. Ejemplo paso 3" src="https://github.com/user-attachments/assets/c641aaa3-4da8-4eb5-853f-b5b1727ebff0">
+  
+   > _Imagen 1. Ejemplo paso 3_
 
-5. En el campo **Etiqueta sin título** escribe `Kueski Pay`.
-6. Haz clic en el botón editar (
-![Screen Shot 2022-04-14 at 13 23 14](https://user-images.githubusercontent.com/101224062/163461638-99a70468-5b3d-40cd-8221-0fae3a23a512.png)
-) del cuadro **Configuración de la etiqueta**, el cual será visible al pasar el cursor sobre él.
-7. En la sección **Personalizado**, haz clic en **HTML personalizado**. <br>
-Se abrirá un modal para agregar el HTML. 
-![Captura de Pantalla 2022-04-05 a la(s) 11 34 05](https://user-images.githubusercontent.com/101224062/163468158-daf5b4ed-0692-463d-95ce-62f2989fb0b3.png)
-> Imagen 2. Botón para personalizar el HTML
+4. Escribir la palabra `Kueski Pay` en el campo **Etiqueta sin título**.
+5. Dar click a la sección **Configuración de la etiqueta**. <br>
+_Se mostrará un menú del lado derecho, dar click a la opción **HTML personalizado**_.
 
-8. Pega el siguiente código HTML en el campo **HTML**.
-Este código realiza el llamado a _Kueski Pay_. 
-```html
-<script type="text/javascript" id='kpay-advertising-script' src="https://cdn.kueskipay.com/widgets.js?authorization=API-KEY&sandbox=false&integration=vtex"></script>
-<script type="text/javascript">
-  new KueskipayAdvertising({
-    paymentConditionsId: 201,
-  }).init();
-</script>
-```
-![Screen Shot 2022-04-14 at 13 26 43](https://user-images.githubusercontent.com/101224062/163462134-26a0c336-1765-4d05-957b-ce2d87a965c4.png)
+   <img width="700" alt="Imagen 2. Ejemplo pasos 4 y 5" src="https://github.com/user-attachments/assets/98d223b5-77ce-46ea-909a-89659ffd3094">
+  
+   > _Imagen 2. Ejemplo pasos 4 y 5_
 
-9. Haz clic en el botón editar (
-![Screen Shot 2022-04-14 at 13 27 30](https://user-images.githubusercontent.com/101224062/163462250-89478f3c-9e5e-4437-b795-f45454f4fc6e.png)
-), el cual será visible al pasar el cursor sobre el cuadro de **Activación**.
-![Captura de Pantalla 2022-04-05 a la(s) 11 31 19](https://user-images.githubusercontent.com/101224062/163468253-05a60722-b453-40bf-9319-643ce0e7370c.png)
-> Imagen 3. Botón para editar activación
+6. Pegar el siguiente código en el campo **HTML**.
 
-10. Haz clic en el botón **+** (
-![Screen Shot 2022-04-14 at 13 27 58](https://user-images.githubusercontent.com/101224062/163462317-4e18caba-34ec-432c-a14b-ae5696c0001e.png)
-).
-11. En el campo **Activador sin título** escribe `Activador Kueski Pay`.
-12. Haz clic en el botón editar (![Screen Shot 2022-04-14 at 13 27 30](https://user-images.githubusercontent.com/101224062/163462250-89478f3c-9e5e-4437-b795-f45454f4fc6e.png) ), el cual será visible al pasar el cursor sobre el cuadro de Configuración del activador.
-13. En la sección **Otros** haz clic en **Evento personalizado**.
-Se desplegará una página para configurar el activador.
-![Captura de Pantalla 2022-04-05 a la(s) 11 35 07](https://user-images.githubusercontent.com/101224062/163468286-cf288c72-57ce-46cd-8b7c-362ff4ae73ec.png)
-> Imagen 4. Botón para configurar un evento personalizado
+   ```html
+   <script type="text/javascript" id='kpay-advertising-script' src="https://cdn.kueskipay.com/widgets.js?authorization=API-KEY&sandbox=false&integration=vtex"></script>
+   <script type="text/javascript">
+     new KueskipayAdvertising({
+       paymentConditionsId: 201,
+     }).init();
+   </script>
+   ```
 
-14. Configura un activador con referencia a la etiqueta de código _HTML_ previamente creada en el paso 7, de la siguiente manera:
+7. Reemplazar en el código los siguientes valores:
 
-    * **Tipo de activador:** `Evento personalizado` <br> ![Screen Shot 2022-04-14 at 13 33 42](https://user-images.githubusercontent.com/101224062/163463068-7c7834af-a54b-4afa-9e63-fd75b0935209.png)
-    * **Nombre del evento:** `.*` <br> ![Screen Shot 2022-04-14 at 13 33 58](https://user-images.githubusercontent.com/101224062/163463107-0e751384-2daf-45f7-bfa5-2f0d69ef5492.png)
-    * **Este activador se activa en:** `Algunos eventos personalizados` <br> ![Screen Shot 2022-04-14 at 13 34 09](https://user-images.githubusercontent.com/101224062/163463127-3ec4ec0d-618c-427e-ad7a-8dd2782da14f.png)
-    * **Ejecute este activador cuando tenga lugar un evento y se cumplan todas las condiciones:** <br> ![Screen Shot 2022-04-14 at 13 33 23](https://user-images.githubusercontent.com/101224062/163463021-27ab3012-65b2-444d-8a0b-0210cb4ba7a9.png)
+   * **authorization** `API-KEY`
+   * **sandbox** `false` 
+     > Define el ambiente correspondiente al valor `API-KEY`, puedes elegir entre `false` y `true`. <br>
+Consulta con el equipo de Kueski si el `API-KEY` proporcionado está en modo sandbox.
+   * **paymentConditionsId** `201` 
+     > Corresponde al ID de _Condiciones de Pago_ asignado al método KUESKI. <br>
+Consulta este valor en la sección [Configurar condición de pago Kueski Pay](https://github.com/kueski-dev/Dev-Center/wiki/VTEX-IO#configurar-pago-personalizado-kueski-pay), paso 7.
 
-15. Haz clic en el botón **Guardar**. <br>
-El activador está configurado. 
-![Captura de Pantalla 2022-04-05 a la(s) 11 22 31](https://user-images.githubusercontent.com/101224062/163463270-4e256f23-24ff-4d69-9484-7ec54de357e0.png)
-> Imagen 5. Activador configurado
+     <img width="600" alt="Imagen 3. Ejemplo pasos 6 y 7" src="https://github.com/user-attachments/assets/3e56f8ea-94a8-4a79-a532-0c70f6d4c313">
+  
+     > _Imagen 3. Ejemplo pasos 6 y 7_
 
+8. Dar click a la sección **Activación**. <br>
+_Se mostrará un menú del lado derecho, dar click al botón :heavy_plus_sign: ubicado en la esquina superior derecha._
 
-16. Haz clic en el botón **Guardar**. <br>
-El activador quedó referenciado al HTML recién creado. 
-![Captura de Pantalla 2022-04-05 a la(s) 11 27 59](https://user-images.githubusercontent.com/101224062/163467550-fa24c0bf-9827-4c1c-9bfb-9fc0e7db4e5c.png)
-> Imagen 6. Activador referenciado a HTML personalizado
+    <img width="500" alt="Imagen 4. Ejemplo paso 8" src="https://github.com/user-attachments/assets/7795e070-b83a-4832-90f7-aa5924cf32f3">
+  
+    > _Imagen 4. Ejemplo paso 8_
 
-17. Haz clic en el botón **Enviar** para publicar los cambios del _Espacio de trabajo de Google Tag Manager_ para que se visualice la forma de pago dentro del checkout de _VTEX_.
+9. Escribir la palabra `Activador Kueski Pay` en el campo **Activador sin título**.
+10. Dar click a la sección **Configuración del activador**. <br>
+_Se mostrará un menú del lado derecho, dar click a la opción **Evento personalizado**._
 
-![Captura de Pantalla 2022-04-05 a la(s) 11 36 13](https://user-images.githubusercontent.com/101224062/163467691-62f61058-8cad-4c37-a6a0-990ac7150dac.png)
-> Imagen 7. Botón para desplegar configuraciones
+    <img width="700" alt="Imagen 5. Ejemplo pasos 9 y 19" src="https://github.com/user-attachments/assets/5068310e-0545-4488-9424-acfdf71cf839">
+  
+    > _Imagen 5. Ejemplo pasos 9 y 10_
+
+11. Llenar los campos con la siguiente información:
+
+    * **Nombre del evento:** `.*` 
+      * :ballot_box_with_check:`Utilizar una expresión regular que coincida con` 
+    * **Este activador se activa en:** `Algunos eventos personalizados` 
+    * **Ejecute este activador cuando tenga lugar un evento y se cumplan todas las condiciones:** 
+      * `Event` 
+      * `contiene` 
+      * `payment` 
+
+12. Dar click al botón **Guardar**.
+
+    <img width="800" alt="Imagen 6. Ejemplo pasos 11 y 12" src="https://github.com/user-attachments/assets/39ccdd9b-5f0d-4d7a-99cf-f2248ebe0e93">
+  
+    > _Imagen 6. Ejemplo pasos 11 y 12_
+
+13. Dar click al botón **Guardar** ubicado en la parte superior. 
+
+14. Publicar los cambios efectuados. <br>
+Dar click al botón **Enviar**
+
+    <img width="600" alt="Imagen 7. Ejemplo paso 14" src="https://github.com/user-attachments/assets/7d6b35e6-1473-4071-b4da-d83bbcf24d6d">
+  
+    > _Imagen 7. Ejemplo paso 14_
+
+🎉 **_Kueski Pay_ ya es visible en el checkout.**
 
 # Instalar widget de Kueski Pay
 
@@ -274,7 +285,8 @@ Los siguientes pasos a seguir son necesarios para instalar el widget de _Kueski 
 
    * **Kueski Pay Public-API-KEY**: `{{API KEY}}`
    * **Environment**: `Productivo`
-     > Esta opción es para definir el ambiente correspondiente al valor Public-API-KEY, puedes elegir entre `Productivo` y `Pruebas`. 
+     > Esta opción es para definir el ambiente correspondiente al valor `{{API KEY}}`, puedes elegir entre `Productivo` y `Pruebas`. <br>
+Consulta con el equipo de Kueski si el `API-KEY` proporcionado está en modo productivo.
    * **Text Align**: `left`
      > Esta opción es para definir la orientación del texto del widget _Kueski Pay_, puedes elegir entre `left`, `center` y `right`. El valor por default es `left`.
 
