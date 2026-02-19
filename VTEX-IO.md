@@ -272,12 +272,12 @@ Los siguientes pasos a seguir son necesarios para instalar el widget de _Kueski 
 1. Iniciar sesión en **VTEX IO CLI**
 2. Instalar la aplicación **Kueski Pay Widget** con el siguiente comando:
    ```
-   vtex install kueskipaypartnermx.kueskipaywidget@2.0.0
+   vtex install kueskipaypartnermx.kueskipaywidget@2.0.1
    ```
-3. En el menú del lado derecho, seguir el siguiente flujo **Apps** -> **Gestión de aplicaciones** -> **Instaladas**
-4. Dar click al botón **Configuración**, en la aplicación **Kueski widget**.
+3. En el menú del lado derecho, seguir el siguiente flujo **Apps** -> **Mis Apps**
+4. Dar click al botón **Configuración**, en la aplicación **Kueski Pay Widget**.
 
-   <img width="600" alt="Imagen 1. Ejemplo paso 3 y 4" src="https://github.com/user-attachments/assets/b157399b-dd6b-4ca0-8a50-4fb975188e02">
+   <img width="600" alt="Imagen 1. Ejemplo paso 3 y 4" src="https://github.com/user-attachments/assets/81b54f65-d7b5-4669-a7bd-12cad51844d0" >
   
    > _Imagen 2. Ejemplo paso 3 y 4_
 
