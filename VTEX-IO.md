@@ -18,17 +18,13 @@ Los requisitos para instalar el método de pago _Kueski Pay_ en VTEX IO son los 
 Los siguientes pasos a seguir son necesarios para configurar _Kueski Pay_ en tu plataforma de VTEX IO y poder hacer uso de su método de pago.
 
 ## Crear rol Kueski Pay
-
 1. Ingresar a tu panel de administración de VTEX IO.
-
 2. En el menú del lado derecho, seguir el siguiente flujo **ACCOUNT SETTINGS** -> **Configuración de la cuenta** -> **Roles de usuario**.
 
    <img width="700" alt="Imagen 1. Ejemplo paso 2" src="https://github.com/user-attachments/assets/34770bba-baf2-4321-8574-f377fcba9e45">
 
    > _Imagen 1. Ejemplo paso 2_
-
 3. Dar click al botón **Nuevo rol**.
-
 4. Llenar los campos  con la siguiente información:
    * **Seleccionar rol**: `Custom`
    * **Nombre del rol**: `Kueski Pay`
@@ -36,7 +32,6 @@ Los siguientes pasos a seguir son necesarios para configurar _Kueski Pay_ en tu 
    <img width="250" alt="Imagen 2. Ejemplo paso 4" src="https://github.com/user-attachments/assets/596e5579-de4f-4eaa-88fd-60b38b0c6c75">
 
    > _Imagen 2. Ejemplo paso 4_
-
 5. En la sección **Productos y recursos** activa las siguientes funcionalidades por producto:
 
    <img width="400" alt="Imagen 3. Ejemplo paso 5" src="https://github.com/kueski-dev/Dev-Center/assets/125920554/895094bb-d952-4fa1-9653-6ff91832ba20">
@@ -45,22 +40,18 @@ Los siguientes pasos a seguir son necesarios para configurar _Kueski Pay_ en tu 
 
 > [!WARNING]
 > Marca solo las casillas mostradas en la **Imagen 3**, ya que de haber una configuración diferente, causará errores en el funcionamiento de Kueski Pay.
-
 6. Dar click al botón **Guardar** ubicado en la parte inferior.
 
 ## Generar clave y token de aplicación
-
 1. En el menú del lado derecho, sigue el siguiente flujo **ACCOUNT SETTINGS** -> **Configuración de la cuenta** -> **Claves de aplicación**.
 
    <img width="700" alt="Imagen 1. Ejemplo paso 1" src="https://github.com/user-attachments/assets/b2bd172d-28b6-4bcc-8e17-33967fa331da">
 
    > _Imagen 1. Ejemplo paso 1_
-
 2. Dar click al botón **ADMINISTRAR MIS CLAVES**.
 3. Dar click al botón **GENERAR NUEVA**.
 4. Escribir la palabra `Kueski Pay` en el campo **Etiqueta**.
-5. Dar click al botón **Agregar ROLES**. <br>
-_Seleccionar y agregar el rol **Kueski Pay**._
+5. Dar click al botón **Agregar ROLES**. Seleccionar y agregar el rol **Kueski Pay**.
 6. Dar click al botón **GENERAR**.
 
    <img width="600" alt="Imagen 2. Ejemplo pasos 4,5 y 6" src="https://github.com/user-attachments/assets/e27e457e-25d3-4c80-81e9-079220dfaa29">
@@ -74,37 +65,42 @@ _Seleccionar y agregar el rol **Kueski Pay**._
    > _Imagen 3. Ejemplo paso 7_
 
 > [!WARNING]
-> No se podrá acceder al **Token de aplicación** una vez cerrada la ventana. En caso de no haberlo guardado, será necesario repetir la sección **Generar clave y token de aplicación**.
+> No se podrá acceder al **Token de aplicación** una vez cerrada la ventana.
 
 ## Configurar proveedor Kueski Pay
+Los siguientes pasos a seguir son necesarios para configurar Kueski Pay en tu plataforma de VTEX IO y poder hacer uso de su método de pago.
+Los siguientes pasos a seguir son necesarios para configurar Kueski Pay en tu plataforma de VTEX IO y poder hacer uso de su método de pago.
+### Instalar conector Kueskiv2 de Kueski Pay
+1. Iniciar sesión en VTEX IO CLI
+2. Instalar la aplicación Kueski Pay Widget con el siguiente comando:
+`vtex install kueskipaypartnermx.kueskiv2@3.2.75`
 
-1. En el menú del lado izquierdo, sigue el siguiente flujo: **Configuración de la tienda** -> **PAGO** -> **Proveedores**.
-2. Dar click al botón **Nuevo proveedor**.
+3. En el menú del lado izquierdo, sigue el siguiente flujo: **Configuración de la tienda** -> **PAGO** -> **Proveedores**.
+4. Dar click al botón **Nuevo proveedor**.
 
    <img width="700" alt="Imagen 1. Ejemplo paso 1 y 2" src="https://github.com/user-attachments/assets/a706525b-4593-4b23-87a3-f6d5d79e7767">
 
-   > _Imagen 1. Ejemplo paso 1 y 2_
+   > _Imagen 1. Ejemplo paso 3 y 4_
+5. Escribir la palabra `kueski` en la barra de búsqueda y seleccionar **KueskiPay**.
 
-3. Escribir la palabra `kueski` en la barra de búsqueda.<br>
-_Seleccionar la opción **KueskiPay**._
+   
+<img width="709" height="404" alt="image" src="https://github.com/user-attachments/assets/e388ba6e-cfe0-4cef-85b8-08b3ce9b6103" />
 
-   <img width="600" alt="Imagen 2. Ejemplo paso 3" src="https://github.com/user-attachments/assets/51cd3385-5195-472d-beb1-8a6540485524">
 
-   > _Imagen 2. Ejemplo paso 3_
-
-4. Llenar los campos con la siguiente información:
-   * **Clave de aplicación**: 
-      * **Ambiente de Producción**: `prod_{{Clave de aplicación}}_{{API KEY Producción}}` <br>
-Ejemplo: `prod_vtexappkey-kueskipaypartnermx-RGJLWD_1721a39a-37b4-4551-09-6478e0527g87`
-      * **Ambiente de Sandbox**: `sandbox_{{Clave de aplicación}}_{{API KEY Sandbox}}` <br>
-Ejemplo: `sandbox_vtexappkey-kueskipaypartnermx-RGJLWD_9be341br-49c1-4e32-8ga7-e2e8007f9048`
+   > _Imagen 2. Ejemplo paso 5_
+6. Llenar los campos con la siguiente información:
+   * **Clave de aplicación**:
+     * **Ambiente de Producción**: `prod_{{Clave de aplicación}}_{{API KEY Producción}}`
+     Ejemplo: `prod_vtexappkey-kueskipaypartnermx-RGJLWD_1721a39a-37b4-4551-09-6478e0527g87`
+     * **Ambiente de Sandbox**: `sandbox_{{Clave de aplicación}}_{{API KEY Sandbox}}`
+     Ejemplo: `sandbox_vtexappkey-kueskipaypartnermx-RGJLWD_9be341br-49c1-4e32-8ga7-e2e8007f9048`
    * **Token de aplicación**: `Token de aplicación`
    * **Nombre**: `KueskiPay`
    * **Activar modo de pruebas**:
-      * **Ambiente de Producción**: :black_square_button:
-      * **Ambiente de Sandbox**: :white_check_mark:
+     * **Ambiente de Producción**: 🔲
+     * **Ambiente de Sandbox**: ✅
 
-5. Dar click al botón **Guardar**.
+7. Dar click al botón **Guardar**.
 
    <img width="600" alt="Imagen 3. Ejemplo paso 4 y 5" src="https://github.com/user-attachments/assets/98c22a3e-f2a4-4b8c-8571-d33a055aca88">
 
@@ -177,6 +173,24 @@ Ejemplo: `sandbox_vtexappkey-kueskipaypartnermx-RGJLWD_9be341br-49c1-4e32-8ga7-e
    <img width="700" alt="Imagen 3. Ejemplo paso 7" src="https://github.com/user-attachments/assets/54775330-37bc-4ec0-ae63-1693af64a908">
 
    > _Imagen 3. Ejemplo paso 7_
+
+
+
+## **Configuraciónde APP Kueski v2**
+1. En el menú del lado izquierdo, seguir el siguiente flujo: **Apps** -> **Mis Apps** -> **Instaladas**
+2. Dar click al botón **Configuración**, en la aplicación **Kueski Payment Provider**.
+
+<img width="1026" height="668" alt="image" src="https://github.com/user-attachments/assets/7de18b21-aab9-4c3f-9ecb-8b616e42105b" />
+
+   > *Imagen 1. Ejemplo pasos 1 y 2*
+3. Llenar los campos con la siguiente información:
+   * **Kueski Pay Public-API-KEY:** `{{API KEY}}`
+   * **Kueski Pay Private-SECRET-KEY:** `{{SECRET KEY}}`
+   * **Kueski Environment (production, staging, sandbox):** Staging
+   
+   > *Esta opción es para definir el ambiente correspondiente al valor `{{API KEY}}`, puedes elegir entre Productivo y Pruebas.*  
+   > *Consulta con el equipo de Kueski si el API-KEY y SECRET-KEY proporcionados están en modo productivo.*
+4. Dar click al botón **Guardar**.
 
 🎉 **El método de pago de _Kueski Pay_ ya está configurado y listo para usar en el comercio.**
 
@@ -305,14 +319,3 @@ Consulta con el equipo de Kueski si el `API-KEY` proporcionado está en modo pro
 8. Guardar los cambios.
 
 ✅ **El widget _Kueski Pay_ ya es visible con la configuración seleccionada.**
-
-
-
-
- 
-
-
-
- 
-
- 
