@@ -181,7 +181,7 @@ vtex install kueskipaypartnermx.kueskiv2@3.2.75
 1. En el menú del lado izquierdo, seguir el siguiente flujo: **Apps** -> **Mis Apps** -> **Instaladas**
 2. Dar click al botón **Configuración**, en la aplicación **Kueski Payment Provider**.
 
-<img width="1026" height="668" alt="image" src="https://github.com/user-attachments/assets/7de18b21-aab9-4c3f-9ecb-8b616e42105b" />
+<img width="700"  alt="image" src="https://github.com/user-attachments/assets/7de18b21-aab9-4c3f-9ecb-8b616e42105b" />
 
    > *Imagen 1. Ejemplo pasos 1 y 2*
 3. Llenar los campos con la siguiente información:
