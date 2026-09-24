@@ -69,11 +69,12 @@ Los siguientes pasos a seguir son necesarios para configurar _Kueski Pay_ en tu 
 
 ## Configurar proveedor Kueski Pay
 Los siguientes pasos a seguir son necesarios para configurar Kueski Pay en tu plataforma de VTEX IO y poder hacer uso de su método de pago.
-Los siguientes pasos a seguir son necesarios para configurar Kueski Pay en tu plataforma de VTEX IO y poder hacer uso de su método de pago.
-### Instalar conector Kueskiv2 de Kueski Pay
+### Instalar conector Kueski v2 de Kueski Pay
 1. Iniciar sesión en VTEX IO CLI
 2. Instalar la aplicación Kueski Pay Widget con el siguiente comando:
-`vtex install kueskipaypartnermx.kueskiv2@3.2.75`
+```
+vtex install kueskipaypartnermx.kueskiv2@3.2.75
+```
 
 3. En el menú del lado izquierdo, sigue el siguiente flujo: **Configuración de la tienda** -> **PAGO** -> **Proveedores**.
 4. Dar click al botón **Nuevo proveedor**.
