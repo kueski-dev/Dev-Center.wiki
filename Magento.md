@@ -1,9 +1,9 @@
 # Antes de iniciar
 
 Los requisitos para instalar el método de pago Kueski Pay en Magento son los siguientes:
-- Versión Magento: `>= 2.4.6` || `2.4.9 <=`
-- `2.4.9 >= v2.20.0` plugin Kueski
-- Versión PHP: `>= 8.1` || `8.5 <=`
+- Versión Magento: `2.4.6 - 2.4.9`
+- Nota: para Magento `>= 2.4.9` se requiere el plugin Kueski `>= v2.20.0`
+- Versión PHP: `8.1 - 8.5`
 - Versión Composer: `composer V2.X`
 
 > [!TIP] 
