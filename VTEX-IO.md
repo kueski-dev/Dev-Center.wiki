@@ -82,7 +82,7 @@ vtex install kueskipaypartnermx.kueskiv2@3.2.75
    <img width="700" alt="Imagen 1. Ejemplo paso 1 y 2" src="https://github.com/user-attachments/assets/a706525b-4593-4b23-87a3-f6d5d79e7767">
 
    > _Imagen 1. Ejemplo paso 3 y 4_
-5. Escribir la palabra `kueski` en la barra de búsqueda y seleccionar **KueskiPay**.
+5. Escribir la palabra `kueski` en la barra de búsqueda y seleccionar **kueskiv2**.
 
    
 <img width="709" height="404" alt="image" src="https://github.com/user-attachments/assets/e388ba6e-cfe0-4cef-85b8-08b3ce9b6103" />
